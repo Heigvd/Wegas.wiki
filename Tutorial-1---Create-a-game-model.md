@@ -17,6 +17,10 @@
                     "pageId": 2
                 }]
             }
+        }, {
+            "id": 2,
+            "type": "Text",
+            "content": "Hello world"
         }]
 
 4. Create a new game by sending the following json to [http://localhost:8080/Wegas/rest/GameModel/](http://localhost:8080/Wegas/rest/GameModel/) using *POST* method and *application/json* content-type.
