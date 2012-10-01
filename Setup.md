@@ -1,6 +1,7 @@
 Glassfish
 ------------------------
-*   Install glassfish v >= 3.1.2, full profile
+*   Install JDK >= 1.7.0
+*   Install Glassfish v >= 3.1.2, full profile
 *   *optional* Enable comet support:
     - (Netbeans) right click on server >> properties >> check enable comet
 *   *optional* Enable websocket support:
