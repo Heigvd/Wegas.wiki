@@ -22,6 +22,8 @@
         {
             "@class": "GameModel",
             "name": "Book",
+            "cssUri":"wegas-tuto/css/wegas-tuto.css",
+            "widgetsUri":"wegas-tuto/db/wegas-tuto-pages.json",
             "games": [{
                 "@class": "Game",
                 "name": "First game",
