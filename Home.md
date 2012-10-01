@@ -1,1 +1,3 @@
-Welcome to the Wegas wiki!
+
+# Tutorials
+1. [Setup]
