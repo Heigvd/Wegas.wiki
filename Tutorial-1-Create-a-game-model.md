@@ -14,7 +14,6 @@
 
         {
             "@class": "GameModel",
-            "id": "999",
             "name": "Book",
             "cssUri":"wegas-tuto/css/wegas-tuto.css",
             "widgetsUri":"wegas-tuto/db/wegas-tuto-pages.json",
@@ -39,9 +38,7 @@
                     "@class":"NumberInstance",
                     "value":1.0
                 },
-                "scope":{
-                    "@class":"TeamScope"
-                },
+                "scope":{ "@class":"TeamScope" },
                 "minValue":1,
                 "maxValue":20
             },{
@@ -53,12 +50,10 @@
                     "@class":"NumberInstance",
                     "value":1.0
                 },
-                "scope":{
-                    "@class":"TeamScope"
-                },
+                "scope":{ "@class":"TeamScope" },
                 "minValue":1,
                 "maxValue":20
-            }],
+            }]
         }
 
 6. Go to [http://localhost:8080/Wegas/wegas-editor/view/lobby.html](http://localhost:8080/Wegas/wegas-editor/view/lobby.html) where you will find your newly created game model. Select it and click on the game to edit it. You can find the player interface on [http://localhost:8080/Wegas/wegas-app/view/lobby.html](http://localhost:8080/Wegas/wegas-app/view/lobby.html).
