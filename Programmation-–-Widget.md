@@ -21,7 +21,8 @@ Avant de rentrer dans le cœur du widget, il est important de préciser le « na
 Après cela, il est possible de créer le widget en lui-même et assigné à notre variable « Dice ». Pour cela une méthode « Y.Base.create() » existe et doit être inscrite dans notre élément globale « Dice » Cette méthode prends en paramètre le nom de notre widget (identique au module puisque ce dernier ne contient qu’un widget), le widget parent (Y.Widget) ainsi qu’un tableau de widget dont les attributs (ATTRS) et méthodes seront automatiquement ajouté à celui-ci. Les deux derniers paramètres sont deux objets : les méthodes et les attributs propres à votre nouveau widget que nous détaillerons ci-après.
 Votre widget doit maintenant ressembler à ceci :
 
-`YUI.add( "wegas-book-dice", function ( Y ) {
+`
+YUI.add( "wegas-book-dice", function ( Y ) {
     "use strict";
 
     var CONTENTBOX = "contentBox", Dice;
@@ -29,7 +30,8 @@ Votre widget doit maintenant ressembler à ceci :
     Dice = Y.Base.create( "wegas-book-dice", Y.Widget, [ Y.WidgetChild, Y.Wegas.Widget, Y.Wegas.persistence.Editable ], {}, {} });
 
     Y.namespace( "Wegas" ).Dice = Dice;
-});`
+});
+`
 
 Il est maintenant possible de créer le widget en lui-même.
 
