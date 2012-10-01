@@ -10,7 +10,7 @@ PostgreSQL
 ------------------------
 *   Download and install http://www.postgresql.org/download/
 *   Create a user with username *user* and password *123*.
-*   Create *wegas-dev* and *wegas-test* tables.
+*   Create *wegas-dev* and *wegas-test* databases.
 *   Download JDBC PostgreSQL driver (most likely 9.1-901 JDBC 4) from http://jdbc.postgresql.org/download.html and place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
 *   Create PostgreSQL Connection pool
     *(not required if launching from Netbeans, since it will automatically use glassfish-resources.xml)*
