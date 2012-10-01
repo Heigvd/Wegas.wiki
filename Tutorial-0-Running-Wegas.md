@@ -6,6 +6,7 @@ Glassfish
     - (Netbeans) right click on server >> properties >> check enable comet
 *   *optional* Enable websocket support:
     - asadmin set configs.config.server-config.network-config.protocols.protocol.http-listener-1.http.websockets-support-enabled=true
+*   (Netbeans) Right-click on project and click on *Run*
 
 PostgreSQL
 ------------------------
