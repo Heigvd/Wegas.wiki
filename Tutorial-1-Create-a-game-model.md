@@ -6,19 +6,6 @@
 
         [{
             "id": 1,
-            "label": "Main layout",
-            "type": "List",
-            "cssClass": "layout",
-            "children": [{
-                    "label":"pageLoader",
-                    "type": "PageLoader",
-                    "id": "maindisplayarea",
-                    "cssClass": "body",
-                    "pageId": 2
-                }]
-            }
-        }, {
-            "id": 2,
             "type": "Text",
             "content": "Hello world"
         }]
