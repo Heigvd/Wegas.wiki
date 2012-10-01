@@ -7,7 +7,7 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 *   Benjamin Gerber ger.benjamin@gmail.com
 
 ### Tutorials
-1. [[Setup|Tutorial-0-Setup]]
+1. [[Running Wegas|Tutorial-0-Running Wegas]]
 2. [[Create a game model|Tutorial 1 Create a game model]]
 2. [[Using pages|Tutorial 2 Using pages]]
 5. [[Creating a new widget|Tutorial 3 – Creating a new widget]]
