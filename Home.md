@@ -7,4 +7,4 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 *   Benjamin Gerber ger.benjamin@gmail.com
 
 ### Tutorials
-1. [Setup](Setup)
+1. [[Setup|Setup]]
