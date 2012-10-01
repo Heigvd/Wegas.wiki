@@ -23,6 +23,7 @@
 
         {
             "@class": "GameModel",
+            "id": "999",
             "name": "Book",
             "cssUri":"wegas-tuto/css/wegas-tuto.css",
             "widgetsUri":"wegas-tuto/db/wegas-tuto-pages.json",
@@ -39,4 +40,9 @@
                 }]
             }]
         }
-* Go to [http://localhost:8080/wegas-editor/view/lobby.html](http://localhost:8080/Wegas/wegas-editor/view/lobby.html) where you will find your newly created game model. Select it and click on the game to edit it. You can find the player interface on [http://localhost:8080/Wegas/wegas-app/view/lobby.html](http://localhost:8080/wegas-app/view/lobby.html).
+
+
+
+6. Create the variables to be used in your game by posting the following to [http://localhost:8080/Wegas/rest/GameModel/999/VariableDescriptor](http://localhost:8080/Wegas/rest/GameModel/999/VariableDescriptor)
+
+6. Go to [http://localhost:8080/Wegas/wegas-editor/view/lobby.html](http://localhost:8080/Wegas/wegas-editor/view/lobby.html) where you will find your newly created game model. Select it and click on the game to edit it. You can find the player interface on [http://localhost:8080/Wegas/wegas-app/view/lobby.html](http://localhost:8080/Wegas/wegas-app/view/lobby.html).
