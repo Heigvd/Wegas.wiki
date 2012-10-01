@@ -9,8 +9,7 @@ créez un nouveau fichier « wegas-book-dice.js » puis ajoutez  votre module (q
 
 `
 YUI.add( "wegas-book-dice", function ( Y ) {
-};
-`
+};`
 
 La fonction « add » demande deux paramètres : le nom du module auquel on veut ajouter une fonction (votre widget) et cette  fonction. Il est également possible, après la fonction, d’ajouter la version minimum de YUI pour utiliser ce widget ainsi qu’un tableau des éléments requis par le widget (inutile ici car déjà précisé dans le loader).
 
@@ -72,7 +71,7 @@ Ces attributs peuvent être précisés lors de la création du widget. Par exemp
 `monDe = new Y.Wegas.Dice({
      min :1,
      max :10
-}) ;`
+});`
 
 C’est également ce qui se passe lorsque ces attributs sont précisés dans l’élément de tpe « Dice » dans le fichier « wegas-book-pages.json de ce jeu. Remarquez que ces attributs peuvent avoir des paramètres comme :
 * Un « type » pour n’accepter qu’un seul type de variable
