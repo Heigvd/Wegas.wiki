@@ -1,4 +1,24 @@
-Un widget est un composant d’interface graphique. Il s’agit d’un objet YUI qui permet de découper sont interface en éléments réutilisable.
+1. La plupart des fichiers requis par le jeu (CSS, pages, variables, widget générales) seront chargés grâce, entre-autre, au fichier « Game Model ». Les widgets spécifiques au jeu ne seront envoyés dynamiquement au client uniquement qu’en spécifiant leur existence dans le fichier « wegas-loader.js ». Ce fichier se trouve dans les dossiers « Wegas/Web Pages/wegas-app/js ». Ce fichier contient une variable nommée « CONFIG » qui contient un objet avec une variable « groups ». Cette dernière contient la variable « module » qui contient tous les widgets qui peuvent être appelé. Pour ajouter un widget qui est propre à votre jeu, suivez l’exemple suivant (deux widgets ajoutés) :
+
+    ```javascript
+/**book CYOA**/
+'wegas-book': {
+    path: 'wegas-book/js/wegas-book-fight.js',
+    requires:['wegas-book-fight', 'wegas-book-dice'],
+    ix_provides: "Fight"
+},                  
+'wegas-book-dice': {
+     path: 'wegas-book/js/wegas-book-dice.js',
+     ix_provides: "Dice"
+},
+    ```
+    La première ligne (‘wegas-book, wegas-book-dice’) est la référence du module contenant le widget à l’objet global « YUI ».
+    « Path » indique l’uri du module contenant le widget à ajouter.
+    « Requires » est un tableau de référence aux modules utilisé par ce widget.
+    « ix_provides » est le nom du widget requis
+
+
+2. Un widget est un composant d’interface graphique. Il s’agit d’un objet YUI qui permet de découper sont interface en éléments réutilisable.
 
 La documentation détaillé de YUI sur les widget se trouve à se trouve à cette adresse :
 [http://yuilibrary.com/yui/docs/widget/](http://yuilibrary.com/yui/docs/widget/)
@@ -21,7 +41,7 @@ Avant de rentrer dans le cœur du widget, il est important de préciser le « na
 Après cela, il est possible de créer le widget en lui-même et assigné à notre variable « Dice ». Pour cela une méthode « Y.Base.create() » existe et doit être inscrite dans notre élément globale « Dice » Cette méthode prends en paramètre le nom de notre widget (identique au module puisque ce dernier ne contient qu’un widget), le widget parent (Y.Widget) ainsi qu’un tableau de widget dont les attributs (ATTRS) et méthodes seront automatiquement ajouté à celui-ci. Les deux derniers paramètres sont deux objets : les méthodes et les attributs propres à votre nouveau widget que nous détaillerons ci-après.
 Votre widget doit maintenant ressembler à ceci :
 
-`
+```javascript
 YUI.add( "wegas-book-dice", function ( Y ) {
     "use strict";
 
@@ -31,7 +51,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
 
     Y.namespace( "Wegas" ).Dice = Dice;
 });
-`
+```
 
 Il est maintenant possible de créer le widget en lui-même.
 
@@ -57,7 +77,8 @@ A cela, il est bien sûre possible de créer les méthodes et variables propres 
 
 Le deuxième objet, les attributs, est un liste de paramètre comme représenté ci-dessous :
 
-`ATTRS : {
+```javascript
+ATTRS : {
     min: {
         type: "Integer",
         value: 1
@@ -66,7 +87,8 @@ Le deuxième objet, les attributs, est un liste de paramètre comme représenté
         type: "Integer",
         value: 6                
     }
-}`
+}
+```
 
 Ces attributs peuvent être précisés lors de la création du widget. Par exemple en faisant :
 
@@ -83,7 +105,7 @@ C’est également ce qui se passe lorsque ces attributs sont précisés dans l�
 
 Ci-dessous, un exemple complet du widget « dice », prêt à l’utilisation, est présenté. Ce widget est constitué d’un bouton (Y.Wegas.Button) (possédant un label et une info-bulle (tooltip) personnalisable) et d’éléments DOM permettant d’afficher la valeur résultante du jet de dé. Il est possible d’activer une animation affichants des valeurs d’aléatoire de dé.  Lorsque le dé est jeté, le widget « lance » (fire) un évenement « diceRolling » et lorsque le résultat final affiché (animation finit si elle est activée) est finit, un événement « diceRolled » est lancé. Le bouton permettant de « lancer » le dé est inutilisable pendant que le résultat est en train d’être calculé.
 
-`
+```javascript
 YUI.add( "wegas-book-dice", function ( Y ) {
     "use strict";
 
@@ -174,4 +196,4 @@ YUI.add( "wegas-book-dice", function ( Y ) {
 
     Y.namespace( "Wegas" ).Dice = Dice;
 });
-`
+```
