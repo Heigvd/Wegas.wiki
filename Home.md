@@ -7,9 +7,8 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 *   Benjamin Gerber ger.benjamin@gmail.com
 
 ### Tutorials
-1. [[Setup|Setup]]
-2. [[Tutorial-1---Create-a-game-model]]
-
+1. [[Setup|Tutorial-0-Setup]]
+2. [[Create a game model|Tutorial 1 Create a game model]]
 
 
 2. [[Navigateur – Lobby|Navigateur – Lobby]]
