@@ -2,7 +2,29 @@ Le fichier « wegas[nom du jeu]-.json » de votre projet contient les données n
 
 Ce fichier peut être divisé en deux parties distinctes : les variables de paramètre du jeu et les variables du jeu. Ces paramètres ressemblent à ceci : 
 
-![j![json](http://desmond.imageshack.us/Himg12/scaled.php?server=12&filename=json2.jpg&res=landing)
+`
+"@class": "GameModel",
+    "name": "Book",
+    "scriptLibrary":{},
+    "cssUri":"wegas-book/css/wegas-book.css",
+    "widgetsUri":"wegas-book/db/wegas-book-pages.json",
+    "games":[{
+        "@class":"Game",
+        "name":"Test-37",
+        "teams":[{
+            "@class": "Team",
+            "name":"red",
+            "players": [ {
+                "@class": "Player",
+                "name": "Jack",
+                "user": {
+                    "@class": "User",
+                    "name": "Luc"
+                }
+            }]
+        }]
+    }]
+`
 
 * @class sert à préciser quel est ce fichier.
 * Name est le nom de votre jeu.
