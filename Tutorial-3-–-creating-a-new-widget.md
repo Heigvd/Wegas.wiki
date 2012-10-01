@@ -1,6 +1,6 @@
 1. La plupart des fichiers requis par le jeu (CSS, pages, variables, widget générales) seront chargés grâce, entre-autre, au fichier « Game Model ». Les widgets spécifiques au jeu ne seront envoyés dynamiquement au client uniquement qu’en spécifiant leur existence dans le fichier « wegas-loader.js ». Ce fichier se trouve dans les dossiers « Wegas/Web Pages/wegas-app/js ». Ce fichier contient une variable nommée « CONFIG » qui contient un objet avec une variable « groups ». Cette dernière contient la variable « module » qui contient tous les widgets qui peuvent être appelé. Pour ajouter un widget qui est propre à votre jeu, suivez l’exemple suivant (deux widgets ajoutés) :
 
-    ```javascript
+    ```js
 /**book CYOA**/
 'wegas-book': {
     path: 'wegas-book/js/wegas-book-fight.js',
@@ -20,28 +20,29 @@
 
 2. Un widget est un composant d’interface graphique. Il s’agit d’un objet YUI qui permet de découper sont interface en éléments réutilisable.
 
-La documentation détaillé de YUI sur les widget se trouve à se trouve à cette adresse :
+  La documentation détaillé de YUI sur les widget se trouve à se trouve à cette adresse :
 [http://yuilibrary.com/yui/docs/widget/](http://yuilibrary.com/yui/docs/widget/)
 
-Pour mieux comprendre le fonctionnement des widgets, créons un dé (widget « dice ») pour un jeu nommé « book »
-Les widgets créés pour Wegas héritent du widget de base de YUI. Pour créer un widget,
+  Pour mieux comprendre le fonctionnement des widgets, créons un dé (widget « dice ») pour un jeu nommé « book »
+  Les widgets créés pour Wegas héritent du widget de base de YUI. Pour créer un widget,
 créez un nouveau fichier « wegas-book-dice.js » puis ajoutez  votre module (qui contiendra votre widget) dans l’objet global « YUI » en écrivant cette ligne :
 
-`
+  ```js
 YUI.add( "wegas-book-dice", function ( Y ) {
-};`
+};
+  ```
 
-La fonction « add » demande deux paramètres : le nom du module auquel on veut ajouter une fonction (votre widget) et cette  fonction. Il est également possible, après la fonction, d’ajouter la version minimum de YUI pour utiliser ce widget ainsi qu’un tableau des éléments requis par le widget (inutile ici car déjà précisé dans le loader).
+  La fonction « add » demande deux paramètres : le nom du module auquel on veut ajouter une fonction (votre widget) et cette  fonction. Il est également possible, après la fonction, d’ajouter la version minimum de YUI pour utiliser ce widget ainsi qu’un tableau des éléments requis par le widget (inutile ici car déjà précisé dans le loader).
 
-Dans la fonction, il généralement écrit en tout premier simplement « "use strict"; ». Cette ligne permet de préciser que chaque erreur doit être relevée par le navigateur. Ceci permet de corriger plus facilement les problèmes qui peuvent survenir lors de la création d’un widget. 
+  Dans la fonction, il généralement écrit en tout premier simplement « "use strict"; ». Cette ligne permet de préciser que chaque erreur doit être relevée par le navigateur. Ceci permet de corriger plus facilement les problèmes qui peuvent survenir lors de la création d’un widget. 
   
-Ensuite, certaine variable globale du module (ou de la fonction) sont précisé. En général, seul deux variables globales sont précisés : La variable « CONTENTBOX » qui permet de simplifié l’accès à l’élément du DOM qui entoure les widgets (la boundingbox deuxième élément DOM existant autour de chaque widget) peut aussi être précisé) et la variable Dice (dans notre cas) qui contiendra le widget du même nom.
+  Ensuite, certaine variable globale du module (ou de la fonction) sont précisé. En général, seul deux variables globales sont précisés : La variable « CONTENTBOX » qui permet de simplifié l’accès à l’élément du DOM qui entoure les widgets (la boundingbox deuxième élément DOM existant autour de chaque widget) peut aussi être précisé) et la variable Dice (dans notre cas) qui contiendra le widget du même nom.
 Avant de rentrer dans le cœur du widget, il est important de préciser le « namespace » du widget et donc l’endroit où cet élément sera accessible.
 
-Après cela, il est possible de créer le widget en lui-même et assigné à notre variable « Dice ». Pour cela une méthode « Y.Base.create() » existe et doit être inscrite dans notre élément globale « Dice » Cette méthode prends en paramètre le nom de notre widget (identique au module puisque ce dernier ne contient qu’un widget), le widget parent (Y.Widget) ainsi qu’un tableau de widget dont les attributs (ATTRS) et méthodes seront automatiquement ajouté à celui-ci. Les deux derniers paramètres sont deux objets : les méthodes et les attributs propres à votre nouveau widget que nous détaillerons ci-après.
+  Après cela, il est possible de créer le widget en lui-même et assigné à notre variable « Dice ». Pour cela une méthode « Y.Base.create() » existe et doit être inscrite dans notre élément globale « Dice » Cette méthode prends en paramètre le nom de notre widget (identique au module puisque ce dernier ne contient qu’un widget), le widget parent (Y.Widget) ainsi qu’un tableau de widget dont les attributs (ATTRS) et méthodes seront automatiquement ajouté à celui-ci. Les deux derniers paramètres sont deux objets : les méthodes et les attributs propres à votre nouveau widget que nous détaillerons ci-après.
 Votre widget doit maintenant ressembler à ceci :
 
-```javascript
+  ```js
 YUI.add( "wegas-book-dice", function ( Y ) {
     "use strict";
 
@@ -51,14 +52,14 @@ YUI.add( "wegas-book-dice", function ( Y ) {
 
     Y.namespace( "Wegas" ).Dice = Dice;
 });
-```
+  ```
 
-Il est maintenant possible de créer le widget en lui-même.
+  Il est maintenant possible de créer le widget en lui-même.
 
 
-L’objet contenant les « méthodes » du widget vous laisse le libre choix de ce que vous voulez créer.  5 méthode représentant le cycle de vie d’un widget et hérité de « Y.Widget » sont néanmoins souvent redéfinit. Il s’agit des fonctions « initializer », « renderUI », « bindUI », « syncUI » et « destroy ».
+  L’objet contenant les « méthodes » du widget vous laisse le libre choix de ce que vous voulez créer.  5 méthode représentant le cycle de vie d’un widget et hérité de « Y.Widget » sont néanmoins souvent redéfinit. Il s’agit des fonctions « initializer », « renderUI », « bindUI », « syncUI » et « destroy ».
  
-La fonction « init » est appelée automatiquement une seule fois au moment de la création du widget. Il fait office de constructeur du widget.	
+  La fonction « init » est appelée automatiquement une seule fois au moment de la création du widget. Il fait office de constructeur du widget.	
 Exemple d’appel : `monDe = new Y.Wegas.Dice() ;`
 
 La fonction « renderUI » doit être appelée la première fois qu’il est demandé d’afficher le contenu du widget. Cette fonction demande en paramètre un sélecteur qui lui permet de savoir à quel endroit (nœud) du DOM s’afficher. Ce nœud du DOM sera la « Bounding Box » du widget.	
@@ -197,3 +198,9 @@ YUI.add( "wegas-book-dice", function ( Y ) {
     Y.namespace( "Wegas" ).Dice = Dice;
 });
 ```
+
+2. Add the newly created widget to the *wegas-tuto/db/wegas-tuto-pages.json* file: 
+
+  ```js
+Todo
+  ```
