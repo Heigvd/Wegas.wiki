@@ -1,5 +1,5 @@
 1. Update the *wegas-tuto/db/wegas-tuto-pages.json* file with the following content:
-
+```json
         [{
             "id": 1,
             "label": "Main layout",
@@ -66,9 +66,10 @@
                     "content":"Cette deuxième sous-page contient un widget 'fight' créer exclusivement pour les scénarios de ce jeu. Cliquez sur combattre pour réduire la vigueur (stamina) de l'adversaire à 0"
                 }]
         }]
+```
 
 2. Edit your page css in the *wegas-tuto/db/wegas-tuto.css* file with the following: 
-
+```css
         .body {
             margin:10px;
         }
@@ -79,5 +80,6 @@
         .wegas-variabledisplay {
             margin:10px;
         }
+```
 
 3. Reload page
