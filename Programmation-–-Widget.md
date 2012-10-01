@@ -83,5 +83,95 @@ C’est également ce qui se passe lorsque ces attributs sont précisés dans l�
 
 Ci-dessous, un exemple complet du widget « dice », prêt à l’utilisation, est présenté. Ce widget est constitué d’un bouton (Y.Wegas.Button) (possédant un label et une info-bulle (tooltip) personnalisable) et d’éléments DOM permettant d’afficher la valeur résultante du jet de dé. Il est possible d’activer une animation affichants des valeurs d’aléatoire de dé.  Lorsque le dé est jeté, le widget « lance » (fire) un évenement « diceRolling » et lorsque le résultat final affiché (animation finit si elle est activée) est finit, un événement « diceRolled » est lancé. Le bouton permettant de « lancer » le dé est inutilisable pendant que le résultat est en train d’être calculé.
 
+`
+YUI.add( "wegas-book-dice", function ( Y ) {
+    "use strict";
 
+    var CONTENTBOX = "contentBox", Dice;
 
+    Dice = Y.Base.create( "wegas-book-dice", Y.Widget, [ Y.WidgetChild, Y.Wegas.Widget, Y.Wegas.persistence.Editable ], {
+        
+        result:0,
+        handlers: new Array(),
+        rollButton:null,
+        isRolling:false,
+        
+        rollDice: function(when, iteration){
+            var cb = this.get(CONTENTBOX), result,
+            min = parseInt(this.get("min")), max = parseInt(this.get("max"));
+            result = Math.ceil(Math.random()*(max-min+1))+min-1;
+            cb.one(".result").setHTML();
+            cb.one(".result").append("<p class='result-value-"+result+"'>"+result+"</p>");
+            if(this.get("animated").indexOf("true")>-1 && iteration>0){
+                Y.later(when, this, Y.bind(this.rollDice, this, when+Math.ceil(when/4), iteration-1));
+            }
+            else{
+                this.result = result;
+                this.fire("diceRolled");
+                this.isRolling = false;
+            }
+        },
+        
+        initializer: function(){
+            this.publish("diceRolling", {});
+            this.publish("diceRolled", {});
+            this.rollButton = new Y.Wegas.Button({
+                label:this.get("label"),
+                tooltip: this.get("tooltip")
+            });
+        },
+        
+        renderUI: function(){
+            var cb = this.get(CONTENTBOX);
+            cb.append("<div class='wegas-dice'></div>");
+            cb.one(".wegas-dice").append("<div class='button'></div>");
+            cb.one(".wegas-dice").append("<div class='result'></div>");
+            this.rollButton.render(cb.one('.wegas-dice .button'));
+        },
+        
+        bindUI: function(){
+            var cb = this.get(CONTENTBOX);
+            this.handlers.push(cb.one(".wegas-dice .button").delegate('click', function(){
+                if(this.isRolling || this.rollButton.get("disabled")) return;
+                this.isRolling = true;
+                this.fire("diceRolling");
+                this.rollDice(30, 12);
+            }, "button", this));
+        },
+        
+        destroy: function(){
+            var i;
+            for (i=0; i<this.handlers.length;i++) {
+                this.handlers[i].detach();
+            }
+            this.rollButton.destroy();
+        }  
+
+    }, {
+        ATTRS : {
+            min: {
+                type: "Integer",
+                value: 1
+            },
+            max: {
+                type: "Integer",
+                value: 6                
+            },
+            animated: {
+                type : "Boolean",
+                value : "false"
+            },
+            label:{
+                type : "String",
+                value : "Lancer le dé"
+            },
+            tooltip:{
+                type : "String",
+                value : null
+            }
+        }
+    });
+
+    Y.namespace( "Wegas" ).Dice = Dice;
+});
+`
