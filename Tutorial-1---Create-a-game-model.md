@@ -1,6 +1,8 @@
-1. Create a *wegas-test* folder in the *Web-Pages/* folder. 
+1. Create a *wegas-tuto* folder in the *Web-Pages/* folder of the Wegas project.
 
-2. Create a *wegas-test/db/wegas-tuto-pages.json* file with the following content:
+2. Create a *wegas-tuto/db/wegas-tuto.css* file.
+
+3. Create a *wegas-tuto/db/wegas-tuto-pages.json* file with the following content:
 
         [{
             "id": 1,
@@ -17,7 +19,7 @@
             }
         }]
 
-3. Create a new game by sending the following json to *wegaspath*/rest/GameModel/
+4. Create a new game by sending the following json to *wegaspath*/rest/GameModel/
 
         {
             "@class": "GameModel",
@@ -37,5 +39,3 @@
                 }]
             }]
         }
-
-2. 
