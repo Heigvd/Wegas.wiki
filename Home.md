@@ -8,6 +8,10 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 
 ### Tutorials
 1. [[Setup|Setup]]
+2. [[Tutorial-1---Create-a-game-model]]
+
+
+
 2. [[Navigateur – Lobby|Navigateur – Lobby]]
 3. [[NetBeans – Structure des fichiers d’un jeu|NetBeans – Structure des fichiers d’un jeu]]
 4. [[Programmation – Game Model|Programmation – Game Model]]
