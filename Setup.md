@@ -1,4 +1,4 @@
-Glassfish setup
+Glassfish
 ------------------------
 *   Install glassfish v >= 3.1.2, full profile
 *   PostgreSQL
@@ -21,7 +21,7 @@ Glassfish setup
     - asadmin ping-connection-pool jdbc/wegas_dev_pool
     - asadmin create-jdbc-resource --connectionpoolid jdbc/wegas_dev_pool jdbc/wegas_dev
 
-Github setup
+Github
 ------------------------
 *  Set up git [http://help.github.com/win-set-up-git/]
 *  git config --global user.name "Your Name"
@@ -30,7 +30,7 @@ Github setup
 *  cd Wegas
 *  clone git@github.com:Heigvd/Wegas.git
 
-Netbeans setup
+Netbeans
 ------------------------
 In the NetBeans installation directory (e.g. C:\Program Files\NetBeans 7.x), edit the etc\netbeans.conf startup configuration. (On both Windows 7 and Linux, you will need to edit the permissions on this file to grant your user the rights to modify it.)
 
