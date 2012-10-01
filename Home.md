@@ -9,7 +9,7 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 ### Tutorials
 1. [[Setup|Tutorial-0-Setup]]
 2. [[Create a game model|Tutorial 1 Create a game model]]
-2. [[Using widgets|Tutorial 2 Using widgets]]
+2. [[Using pages|Tutorial 2 Using pages]]
 5. [[Creating a new widget|Tutorial 3 – Creating a new widget]]
 
 ### Documentation
