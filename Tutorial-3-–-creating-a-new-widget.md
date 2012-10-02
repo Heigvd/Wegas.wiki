@@ -548,11 +548,11 @@ YUI.add( "wegas-book-fight", function ( Y ) {
         ]
     }
 ]
-  ```css
+  ```
 
 5. adjust your CSS file :
  
-  ```
+  ```css
 .body {
     margin:10px;
 }
@@ -634,6 +634,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
     font-weight: bold;
     margin-right:10px;
 }
+
   ```
 
 6. Reload page 
