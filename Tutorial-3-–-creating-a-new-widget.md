@@ -550,7 +550,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
 ]
   ```
 
-5. adjust your CSS file and add dice's images in your 'image' folder :
+5. Adjust your CSS file and add dice's images in your 'image' folder :
  
   ```css
 .body {
