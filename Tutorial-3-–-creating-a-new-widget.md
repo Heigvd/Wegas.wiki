@@ -16,7 +16,7 @@
  * « Path » indique l’uri du module contenant le widget à ajouter.
  * « Requires » est un tableau de référence aux modules utilisé par ce widget.
  * « ix_provides » est le nom du widget requis
-
+ 
 
 
 2. Un widget est un composant d’interface graphique. Il s’agit d’un objet YUI qui permet de découper sont interface en éléments réutilisable.
