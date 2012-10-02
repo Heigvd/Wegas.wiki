@@ -300,7 +300,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
                         "plugins": [{
                                 "fn": "ExecuteScriptAction",
                                 "cfg": {
-                                    "onClick": "importPackage(com.wegas.core.script);\nstamina.value += 10;"
+                                    "onClick": "stamina.value += 10;"
                                 }
                             },{
                                 "fn": "OpenPageAction",
