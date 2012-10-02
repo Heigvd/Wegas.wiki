@@ -78,7 +78,7 @@ Exemple d’appel : `monDe.destroy() ;`
 
   Le deuxième objet (de la méthode Y.Base.create()), les attributs est un liste de paramètres comme représenté ci-dessous :
 
-```javascript
+  ```javascript
 ATTRS : {
     min: {
         type: "Integer",
@@ -89,14 +89,16 @@ ATTRS : {
         value: 6                
     }
 }
-```
+  ```
 
   Ces attributs peuvent être précisés lors de la création du widget. Par exemple en faisant :
 
-`monDe = new Y.Wegas.Dice({
+  ```js
+monDe = new Y.Wegas.Dice({
      min :1,
      max :10
-});`
+});
+  ```
 
   C’est également ce qui se passe lorsque ces attributs sont précisés dans l’élément de tpe « Dice » dans le fichier « wegas-book-pages.json de ce jeu. Remarquez que ces attributs peuvent avoir des paramètres comme :
 * Un « type » pour n’accepter qu’un seul type de variable
@@ -106,7 +108,7 @@ ATTRS : {
 
   Ci-dessous, un exemple complet du widget « dice », prêt à l’utilisation, est présenté. Ce widget est   constitué d’un bouton (Y.Wegas.Button) (possédant un label et une info-bulle (tooltip) personnalisable) et d’éléments DOM permettant d’afficher la valeur résultante du jet de dé. Il est possible d’activer une animation affichants des valeurs d’aléatoire de dé.  Lorsque le dé est jeté, le widget « lance » (fire) un évenement « diceRolling » et lorsque le résultat final affiché (animation finit si elle est activée) est finit, un événement « diceRolled » est lancé. Le bouton permettant de « lancer » le dé est inutilisable pendant que le résultat est en train d’être calculé.
 
-```javascript
+  ```javascript
 YUI.add( "wegas-book-dice", function ( Y ) {
     "use strict";
 
@@ -197,7 +199,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
 
     Y.namespace( "Wegas" ).Dice = Dice;
 });
-```
+  ```
 
 3. Use the newly created widget in a other widget (see methode 'initializer()' in line 97) :
 
