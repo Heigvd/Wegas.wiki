@@ -76,7 +76,7 @@ Exemple d’appel : `monDe.destroy() ;`
 A cela, il est bien sûre possible de créer les méthodes et variables propres à ce widget.
 
 
-Le deuxième objet, les attributs, est un liste de paramètre comme représenté ci-dessous :
+Le deuxième objet (de la méthode Y.Base.create()), les attributs est un liste de paramètres comme représenté ci-dessous :
 
 ```javascript
 ATTRS : {
