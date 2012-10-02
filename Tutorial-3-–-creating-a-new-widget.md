@@ -101,9 +101,9 @@ monDe = new Y.Wegas.Dice({
   ```
 
   C’est également ce qui se passe lorsque ces attributs sont précisés dans l’élément de tpe « Dice » dans le fichier « wegas-book-pages.json de ce jeu. Remarquez que ces attributs peuvent avoir des paramètres comme :
-* Un « type » pour n’accepter qu’un seul type de variable
-* Une « value » qui sera la valeur par défaut de l’attribut
-* Un « validator » qui est une fonction permettant de restreindre les valeurs possibles (par exemple « Y.Lang.isArray » ou une fonction de votre création).
+  * Un « type » pour n’accepter qu’un seul type de variable
+  * Une « value » qui sera la valeur par défaut de l’attribut
+  * Un « validator » qui est une fonction permettant de restreindre les valeurs possibles (par exemple « Y.Lang.isArray » ou une fonction de votre création).
 
 
   Ci-dessous, un exemple complet du widget « dice », prêt à l’utilisation, est présenté. Ce widget est   constitué d’un bouton (Y.Wegas.Button) (possédant un label et une info-bulle (tooltip) personnalisable) et d’éléments DOM permettant d’afficher la valeur résultante du jet de dé. Il est possible d’activer une animation affichants des valeurs d’aléatoire de dé.  Lorsque le dé est jeté, le widget « lance » (fire) un évenement « diceRolling » et lorsque le résultat final affiché (animation finit si elle est activée) est finit, un événement « diceRolled » est lancé. Le bouton permettant de « lancer » le dé est inutilisable pendant que le résultat est en train d’être calculé.
