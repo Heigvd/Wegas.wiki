@@ -18,6 +18,7 @@
  * « ix_provides » est le nom du widget requis
 
 
+
 2. Un widget est un composant d’interface graphique. Il s’agit d’un objet YUI qui permet de découper sont interface en éléments réutilisable.
 
   La documentation détaillé de YUI sur les widget se trouve à se trouve à cette adresse :
