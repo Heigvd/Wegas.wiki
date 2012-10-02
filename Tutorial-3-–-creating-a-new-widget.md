@@ -199,7 +199,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
 });
 ```
 
-4. Use the newly created widget in a other widget (see methode 'initializer()' in line 97) :
+3. Use the newly created widget in a other widget (see methode 'initializer()' in line 97) :
 
   ```js
 YUI.add( "wegas-book-fight", function ( Y ) {
@@ -406,7 +406,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
 });
   ```
 
-4. Add the newly created widget to the *wegas-tuto/db/wegas-tuto-pages.json* file (see 3nd pages (id 3), 2nd children): 
+4. Add the newly created widget to the *wegas-tuto/db/wegas-tuto-pages.json* file (see 3nd pages (id 3), 2nd children). the "type" element fetch the widget, the others elements are the widget's ATTRS : 
   ```json
 [{
         "id": 1,
