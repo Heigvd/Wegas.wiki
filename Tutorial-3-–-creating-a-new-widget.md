@@ -408,7 +408,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
 });
   ```
 
-4. Add the newly created widget to the *wegas-tuto/db/wegas-tuto-pages.json* file (see 3nd pages (id 3), 2nd children). the "type" element fetch the widget, the others elements are the widget's ATTRS : 
+4. Add the newly created widget to the *wegas-tuto/db/wegas-tuto-pages.json* file (see 2nd pages (id 3), 2nd children). the "type" element fetch the widget, the others elements are the widget's ATTRS : 
   ```json
 [{
         "id": 1,
@@ -446,7 +446,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
         "type":"List",
         "children":[{
                 "type": "Text",
-                "content":"Bienvenue, ceci est la première page de ce tutoriel. La page (élément général existant sur chaque 'interface' du jeu) contient un titre ainsi que la valeure de vigueur (stamina) et de combat (combat skill) de notre héros. Cette page est constituée également d'une sous-page (inteface changeante du jeu) contenant un widget 'list' qui contient un widget 'text' (ce texte) ainsi qu'un widget 'button' (le bouton ci-dessous). Cliquez sur ce dernier pour aller à la sous-page suivante."
+                "content":"Bienvenue, ceci est la première page de ce tutoriel. La page (élément général existant sur chaque 'interface' du jeu) contient un titre ainsi que la valeur de vigueur (stamina) et de combat (combat skill) de notre héros. Cette page est constituée également d'une sous-page (interface changeante du jeu) contenant un widget 'list' qui contient un widget 'text' (ce texte) ainsi qu'un widget 'button' (le bouton ci-dessous). Cliquez sur ce dernier pour aller à la sous-page suivante."
             },{
                 "type":"List",
                 "label":"Choices",
