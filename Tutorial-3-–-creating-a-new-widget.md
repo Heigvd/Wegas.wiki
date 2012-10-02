@@ -552,7 +552,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
 
 5. adjust your CSS file :
  
-```css
+  ```css
 .body {
     margin:10px;
 }
