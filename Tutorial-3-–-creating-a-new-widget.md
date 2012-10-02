@@ -201,7 +201,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
 });
   ```
 
-3. Use the newly created widget in a other widget (see methode 'initializer()' in line 97) :
+3. Use the newly created widget in a other widget (see methode 'initializer()') :
 
   ```js
 YUI.add( "wegas-book-fight", function ( Y ) {
