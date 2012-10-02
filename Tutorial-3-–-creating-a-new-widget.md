@@ -635,3 +635,5 @@ YUI.add( "wegas-book-fight", function ( Y ) {
     margin-right:10px;
 }
  ```
+
+6. Reload page 
