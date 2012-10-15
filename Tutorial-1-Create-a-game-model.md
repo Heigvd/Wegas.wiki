@@ -6,7 +6,7 @@
 De préférence, le nom de chacun des fichiers suit cette forme : « wegas-[nom du jeu]-[éventuel précision d’élément].[extension]. Le fichier « pages » du dossier db d’un jeu d’échecs se nommera donc « wegas- chess-pages.js ».
   Si vous avez un doute sur les structures des fichiers ou du contenu d’un fichier en général, n’hésitez pas à aller voir comment est fait un autre projet déjà créé.<br/>   
       
-2. Create a *wegas-tuto/db/wegas-tuto.css* file.
+2. Create a *wegas-tuto/css/wegas-tuto.css* file.
 
 3. Create a *wegas-tuto/db/wegas-tuto-pages.json* file with the following content:
 ```json
