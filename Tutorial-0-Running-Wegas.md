@@ -23,6 +23,7 @@ PostgreSQL
 Apache Jackrabbit
 ------------------------
 *   Copy *WEGASSRC*/src/main/setup/JRFile to *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
+*   Create database *jcr* with owner *user* in PostgreSQL.
 *   **_(Deprecated)_** Download Java Content Repository API from http://repo1.maven.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.jar, place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/ and restart Glassfish
 *   **_(Deprecated)_** Download from http://www.apache.org/dyn/closer.cgi/jackrabbit/2.4.2/jackrabbit-jca-2.4.2.rar
 *   **_(Deprecated)_** Deploy this file on Glassfish (Go to *http://localhost:4848/* >> *Applications* >> *Deploy...* )
