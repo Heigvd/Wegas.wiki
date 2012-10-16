@@ -57,7 +57,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
   Il est maintenant possible de créer le widget en lui-même.
 
 
-  L’objet contenant les « méthodes » du widget vous laisse le libre choix de ce que vous voulez créer.  5 méthode représentant le cycle de vie d’un widget et hérité de « Y.Widget » sont néanmoins souvent redéfinit. Il s’agit des fonctions « initializer », « renderUI », « bindUI », « syncUI » et « destroy ».
+  L’objet contenant les « méthodes » du widget vous laisse le libre choix de ce que vous voulez créer.  5 méthode représentant le cycle de vie d’un widget et hérité de « Y.Widget » sont néanmoins souvent redéfinit. Il s’agit des fonctions « initializer », « renderUI », « bindUI », « syncUI » et « destructor ».
  
   La fonction « init » est appelée automatiquement une seule fois au moment de la création du widget. Il fait office de constructeur du widget.	
 Exemple d’appel : `monDe = new Y.Wegas.Dice() ;`
@@ -70,7 +70,7 @@ Exemple d’appel : `monDe.render(‘.maclass’) ;`
   La fonction « syncUI » n’est pas appelée automatiquement mais peut être appelée à chaque fois qu’un élément du widget doit être synchronisé (modification du contenu ou de l’affichage). Elle est souvent appelée après une action définie dans la fonction bindUI.
 Exemple d’appel : `monDe.sync() ;`
 
-  Finalement, la fonction « destroy » est appelée automatiquement au moment de la destruction du widget. Elle permet de détruire proprement les fonctions et sous-widgets liés à ce widget.	
+  Finalement, la fonction « destructor » est appelée automatiquement au moment de la destruction du widget. Elle permet de détruire proprement les fonctions et sous-widgets liés à ce widget.	
 Exemple d’appel : `monDe.destroy() ;`
 
   A cela, il est bien sûre possible de créer les méthodes et variables propres à ce widget.
@@ -164,7 +164,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
             }, "button", this));
         },
         
-        destroy: function(){
+        destructor: function(){
             var i;
             for (i=0; i<this.handlers.length;i++) {
                 this.handlers[i].detach();
@@ -359,7 +359,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
             this.displayOpponentState(cb);
         },
         
-        destroy: function(){
+        destructor: function(){
             var i;
             for (i=0; i<this.handlers.length;i++) {
                 this.handlers[i].detach();
