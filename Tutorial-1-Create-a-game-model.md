@@ -64,6 +64,18 @@ De préférence, le nom de chacun des fichiers suit cette forme : « wegas-[nom 
         },
         "minValue":1,
         "maxValue":20
+    },{
+        "@class":"NumberDescriptor",
+        "name":"currentPage",
+        "editorLabel":"currentPage",
+        "label":"currentPage",
+        "defaultInstance":{
+            "@class":"NumberInstance",
+            "value":2.0
+        },
+        "scope":{
+            "@class":"TeamScope"
+        }
     }]
 }
 ```
