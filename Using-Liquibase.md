@@ -45,7 +45,7 @@ liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
   --changeLogFile="relativeToClasspathFile.xml" status
 ```
 
-source: [Liquibase manual](http://www.liquibase.org/manual/command_line)
+Source: [Liquibase manual](http://www.liquibase.org/manual/command_line)
 
 ### Notes ###
  * Change log generation creates a changeSet for each change. It is possible to combine every changeSet into one changeSet.
