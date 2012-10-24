@@ -1,7 +1,7 @@
 ##Liquibase setup##
 1. Download liquibase [command line tool](https://github.com/downloads/liquibase/liquibase/liquibase-2.0.5-bin.zip). Extract it anywhere.
 1. Add postgreSQL jdbc driver to liquibase directory.
-1. (Optional) Create a property file _liquibase.properties_ in liquibase directory to avoid command line parameters.
+1. (Optional, Wegas setup) Create a property file _liquibase.properties_ in liquibase directory to avoid command line parameters.
 ```
 driver=org.postgresql.Driver
 # Path matching wegas root; JDBC driver
@@ -16,5 +16,9 @@ referenceUsername=user
 referencePassword=123
 ```
 
-##Usage##
+##Usage examples##
 Using command line (assume: current directory is liquibase directory and liquibase.properties is set)
+ * **generateChangeLog** Generate a complete changelog for target database and stores it in changeLogFile `liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" --changeLogFile="ignoreClasspathFile.xml" generateChangeLog`
+ * **diffChangeLog** Generate a changelog between old database to new database and stores it in changeLogFile `liquibase --url="jdbc:postresql://[oldserver]:5432/[olddatabase]" diffChangeLog --referenceUrl="jdbc:postresql://[newserver]:5432/[newdatabase]"`
+ * **update** Use changeLogFile's changeSet to patch target database `liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" --changeLogFile="relativeToClasspathFile.xml" update`
+ * **changeLogSync** Update target database's version with changeLogFile. Those patches won't applie during further updates `liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" --changeLogFile="relativeToClasspathFile.xml" changeLogSync`
