@@ -8,13 +8,14 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 
 ### Tutorials
 1. [[Running Wegas|Tutorial-0-Running Wegas]]
-2. [[Create a game model|Tutorial 1 Create a game model]]
-2. [[Using pages|Tutorial 2 Using pages]]
-5. [[Creating a new widget|Tutorial 3 – Creating a new widget]]
+1. [[Create a game model|Tutorial 1 Create a game model]]
+1. [[Using pages|Tutorial 2 Using pages]]
+1. [[Creating a new widget|Tutorial 3 – Creating a new widget]]
 
 ### Documentation
-2. [[Navigateur – Lobby|Navigateur – Lobby]]
+1. [[Navigateur – Lobby|Navigateur – Lobby]]
+1. [[Liquibase usage|Using Liquibase]]
 
 ### Deprecated
-3. [[NetBeans – Structure des fichiers d’un jeu|NetBeans – Structure des fichiers d’un jeu]]
-4. [[Programmation – Game Model|Programmation – Game Model]]
+1. [[NetBeans – Structure des fichiers d’un jeu|NetBeans – Structure des fichiers d’un jeu]]
+1. [[Programmation – Game Model|Programmation – Game Model]]
