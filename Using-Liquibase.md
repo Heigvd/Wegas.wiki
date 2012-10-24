@@ -1,7 +1,8 @@
+_Command line usage_
 ##Liquibase setup##
 1. Download liquibase [command line tool](https://github.com/downloads/liquibase/liquibase/liquibase-2.0.5-bin.zip). Extract it anywhere.
 1. Add postgreSQL jdbc driver to liquibase directory.
-1. (Optional, Wegas setup) Create a property file _liquibase.properties_ in liquibase directory to avoid command line parameters.
+1. (Optional, Wegas setup) Create a property file _liquibase.properties_ in liquibase directory to avoid command line parameters. Addapt it to your needs.
 ```
 driver=org.postgresql.Driver
 # Path matching wegas root; JDBC driver
