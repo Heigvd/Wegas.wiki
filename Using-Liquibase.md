@@ -50,3 +50,4 @@ source: [Liquibase manual](http://www.liquibase.org/manual/command_line)
 ### Notes ###
  * Change log generation creates a changeSet for each change. It is possible to combine every changeSet into one changeSet.
  * To export data, add `--diffTypes="data"` to **generateChangeLog** command.
+ * It is possible to apply two changeSets with the same checkSum, the set (file, author, id) has to be unique.
