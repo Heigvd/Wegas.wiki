@@ -18,7 +18,32 @@ referencePassword=123
 
 ##Usage examples##
 Using command line (assume: current directory is liquibase directory and liquibase.properties is set)
- * **generateChangeLog** Generate a complete changelog for target database and stores it in changeLogFile `liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" --changeLogFile="ignoreClasspathFile.xml" generateChangeLog`
- * **diffChangeLog** Generate a changelog between old database to new database and stores it in changeLogFile `liquibase --url="jdbc:postresql://[oldserver]:5432/[olddatabase]" diffChangeLog --referenceUrl="jdbc:postresql://[newserver]:5432/[newdatabase]"`
- * **update** Use changeLogFile's changeSet to patch target database `liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" --changeLogFile="relativeToClasspathFile.xml" update`
- * **changeLogSync** Update target database's version with changeLogFile. Those patches won't applie during further updates `liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" --changeLogFile="relativeToClasspathFile.xml" changeLogSync`
+ * **generateChangeLog** Generate a complete changelog for target database and stores it in changeLogFile 
+```
+liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+  --changeLogFile="ignoreClasspathFile.xml" generateChangeLog
+```
+ * **diffChangeLog** Generate a changelog between old database to new database and stores it in changeLogFile
+```
+liquibase --url="jdbc:postresql://[oldserver]:5432/[olddatabase]" \
+  diffChangeLog --referenceUrl="jdbc:postresql://[newserver]:5432/[newdatabase]"
+```
+ * **update** Use changeLogFile's changeSet to patch target database
+```
+liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+  --changeLogFile="relativeToClasspathFile.xml" update
+```
+ * **changeLogSync** Update target database's version with changeLogFile. Those patches won't applie during further updates
+```
+liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+  --changeLogFile="relativeToClasspathFile.xml" changeLogSync
+```
+ * **status** Check if changeLogFile's changeSets where applied
+```
+liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+  --changeLogFile="relativeToClasspathFile.xml" status
+```
+
+### Notes ###
+ * Change log generation creates a changeSet for each change. It is possible to combine every changeSet into one changeSet.
+ * To export data, add `--diffTypes="data"` to **generateChangeLog** command.
