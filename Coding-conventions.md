@@ -26,9 +26,11 @@ For complete examples you can refer to [wegas-app.js](https://github.com/Heigvd/
 
 ## Comment conventions
 ### First file tag
+``` 
  @ fileoverview <br />
  Eventual description of the JS file content <br />
  @ authors authors name <br />
+```
 
 ### Class
  @name Class name <br />
