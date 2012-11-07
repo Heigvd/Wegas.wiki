@@ -62,9 +62,9 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 
 
 ### Event
- @memberOf Class name#
- @name Event name
- @event 
+ @memberOf Class name# <br />
+ @name Event name <br />
+ @event <br />
 
  @description Event description
 
