@@ -62,7 +62,7 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 
 
 ### Event
- @memberOf Class name#
+ @memberOf Class name> #
  @name Event name
 
  @event 
