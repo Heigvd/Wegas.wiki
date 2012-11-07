@@ -15,6 +15,7 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 ### Documentation
 1. [[Navigateur – Lobby|Navigateur – Lobby]]
 1. [[Liquibase usage|Using Liquibase]]
+1. [[Coding-conventions | Coding-conventions]]
 
 ### Deprecated
 1. [[NetBeans – Structure des fichiers d’un jeu|NetBeans – Structure des fichiers d’un jeu]]
