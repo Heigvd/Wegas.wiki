@@ -14,7 +14,7 @@ JSDoc module allows generating the JavaScript documentation. To recognize automa
 6. For add an event, you must use the tag _@memberOf Class name#_ followed by tags _@name_ and _@event_
 7. JSDoc didn’t contain a tag for attributes (ATTRS), follow the attributes example
 
-For complete examples you can refer to wegas-app.js and wegas-editor.js files
+For complete examples you can refer to [wegas-app.js](https://github.com/Heigvd/Wegas/blob/master/src/main/webapp/wegas-app/js/wegas-app.js) and [wegas-editor.js](https://github.com/Heigvd/Wegas/blob/master/src/main/webapp/wegas-editor/js/wegas-editor.js) files
 
 ## Comment conventions
 ### First file tag
@@ -60,11 +60,11 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
  @memberOf Class name# <br />
  @name attrributes <br />
  @description <br />
- <p><strong>Method</strong></p>
- <ul>
-    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
-    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
- </ul>
+> <p><strong>Method</strong></p>
+> <ul>
+>    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
+>    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
+> </ul>
 
 
 ## Links
