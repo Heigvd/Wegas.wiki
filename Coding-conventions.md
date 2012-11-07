@@ -69,8 +69,8 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
  @description Event description
 
 ### Attributes convention
-`@memberOf Class name#`
-* @name attrributes
+`@memberOf Class name#
+* @name attrributes`
 * @description
 * <p><strong>Method</strong></p>
 * <ul>
