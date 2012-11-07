@@ -3,11 +3,11 @@
 # JavaScript
 ## Space conventions
 exemple
-> `If (ttt = 0) {
->    example: function (str) {
->            return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, >'&gt;').replace(/"/g, '&quot;');
->        }
->}`
+ `If (ttt = 0) { <br />
+    example: function (str) { <br />
+            return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); <br />
+        } <br />
+}`
 ## JsDoc General Information
 JSDoc module allows generating the JavaScript documentation. To recognize automatically the comments from a Js document, there are some rules.
 
