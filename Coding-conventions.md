@@ -71,7 +71,7 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 */'
 
 ### Attributes convention
-'/**
+/**
 * @memberOf Class name#
 * @name attrributes
 * @description
@@ -80,8 +80,9 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 *    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
 *    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
 * </ul>
-*/'
+*/
 
 ## Links
 Wiki jsdoc plugin : [http://code.google.com/p/jsdoc-toolkit/w/list](http://code.google.com/p/jsdoc-toolkit/w/list)
-Availabletags : [http://code.google.com/p/jsdoc-toolkit/wiki/TagReference](http://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
+
+Available tags : [http://code.google.com/p/jsdoc-toolkit/wiki/TagReference](http://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
