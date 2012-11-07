@@ -40,44 +40,56 @@ For complete examples you can refer to [wegas-app.js](https://github.com/Heigvd/
 ``` 
 
 ### Extends class
- @name Class name <br />
- @extends Extended class name <br />
- @class Class description <br />
+```
+ @name Class name
+ @extends Extended class name
+ @class Class description
+```
 
 ### Method
- @methodOf Class name# <br />
- @name Method name <br />
- @param Prameter Parameter description <br />
- @return {type} Return description <br />
- @description Method description <br />
+```
+ @methodOf Class name#
+ @name Method name
+ @param Prameter Parameter description
+ @return {type} Return description
+ @description Method description
+```
 
 ### Static method
- @methodOf Class name <br />
- @static <br />
- @name Method name <br />
- @description Method description <br />
+```
+ @methodOf Class name
+ @static
+ @name Method name
+ @description Method description
+```
 
 ### Private method
- @methodOf Class name# <br />
- @private <br />
- @name Method name <br />
- @description Method description <br />
+```
+ @methodOf Class name#
+ @private
+ @name Method name
+ @description Method description
+```
 
 ### Event
- @memberOf Class name# <br />
- @name Event name <br />
- @event <br />
- @description Event description<br />
+```
+ @memberOf Class name#
+ @name Event name
+ @event
+ @description Event description
+```
 
 ### Attributes convention
- @memberOf Class name# <br />
- @name attrributes <br />
- @description <br />
-`<p><strong>Method</strong></p>`<br />
-` <ul>`<br />
-`    <li>base: Base Url for app, <i>default: /Wegas/</i></li>`<br />
-`    <li>layoutSrc : xxxxxxxxxxxxxxx</li>`<br />
-` </ul>`<br />
+```
+ @memberOf Class name#
+ @name attrributes
+ @description
+ <p><strong>Method</strong></p>
+   <ul>
+    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
+    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
+ </ul>
+```
 
 ## Links
 Wiki jsdoc plugin : [http://code.google.com/p/jsdoc-toolkit/w/list](http://code.google.com/p/jsdoc-toolkit/w/list)
