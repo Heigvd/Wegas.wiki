@@ -1,7 +1,14 @@
 # Java
 
 # JavaScript
-## General Information
+## Space conventions
+exemple
+`If (ttt = 0) {
+    example: function (str) {
+            return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        }
+}`
+## JsDoc General Information
 JSDoc module allows generating the JavaScript documentation. To recognize automatically the comments from a Js document, there are some rules.
 
 1. The first tag in the JS file should be _@fileoverview_. This tag allows the plugin JSDoc to recognize that the file must be parsed and also allows him to interpret the tags _@authors_ and _@version_
