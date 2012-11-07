@@ -21,7 +21,7 @@ JSDoc module allows generating the JavaScript documentation. To recognize automa
 1. A class can also extend another one. For this, two tags exists : _@extends_ and _@augments_
 1. To comment a method, it is important to start with the tag _@methodOf class name #_
    **Attention** the # at end of the tag, means that is NOT a static method
-1. To comment a static method, it is important to start with the tag _@methodOf class name _
+1. To comment a static method, it is important to start with the tag _@methodOf class name_
    **Attention** This time there is no # at end of the tag, this indicate that is a static method. To be clear, directly after _@methodOf_ add the tag _@static_ 
 1. For add an event, you must use the tag _@memberOf Class name#_ followed by tags _@name_ and _@event_
 1. JSDoc didn’t contain a tag for attributes (ATTRS), follow the attributes example
