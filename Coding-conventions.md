@@ -6,8 +6,11 @@ Example
 ```
 If (ttt = 0) {
     example: function (str) {
-            return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+            return "asdasddasd";
         }
+}
+
+for (i=0; i<10; i++) {
 }
 ```
 ## JsDoc General Information ##
