@@ -55,32 +55,28 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 */'
 
 ### Private method
-'/**
-* @methodOf Class name#
-* @private
-* @name Method name
-* @description Method description
-*/'
+ @methodOf Class name#
+ @private
+ @name Method name
+ @description Method description
+
 
 ### Event
-'/**
-* @memberOf Class name#
-* @name Event name
-* @event 
-* @description Event description
-*/'
+ @memberOf Class name#
+ @name Event name
+ @event 
+ @description Event description
 
 ### Attributes convention
-/**
-* @memberOf Class name#
-* @name attrributes
-* @description
-* <p><strong>Method</strong></p>
-* <ul>
-*    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
-*    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
-* </ul>
-*/
+ @memberOf Class name#
+ @name attrributes
+ @description
+ <p><strong>Method</strong></p>
+ <ul>
+    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
+    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
+ </ul>
+
 
 ## Links
 Wiki jsdoc plugin : [http://code.google.com/p/jsdoc-toolkit/w/list](http://code.google.com/p/jsdoc-toolkit/w/list)
