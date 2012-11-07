@@ -18,65 +18,53 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 
 ## Comment conventions
 ### First file tag
-`/**
-* @ fileoverview 
-* Eventual description of the JS file content 
-* @ authors authors name (Optionnel)
-*/`
+ @ fileoverview <br />
+ Eventual description of the JS file content <br />
+ @ authors authors name <br />
 
 ### Class
-`/**
-* @name Class name
-* @class Class description
-*/`
+ @name Class name <br />
+ @class Class description <br />
 
 ### Extends class
-`/**
-* @name Class name
-* @extends Extended class name
-* @class Class description
-*/`
+ @name Class name <br />
+ @extends Extended class name <br />
+ @class Class description <br />
 
 ### Method
-`/**
-* @methodOf Class name#
-* @name Method name
-* @param Prameter Parameter description
-* @return {type} Return description
-* @description Method description
-*/`
+ @methodOf Class name# <br />
+ @name Method name <br />
+ @param Prameter Parameter description <br />
+ @return {type} Return description <br />
+ @description Method description <br />
 
 ### Static method
-'/**
-* @methodOf Class name
-* @static
-* @name Method name
-* @description Method description
-*/'
+ @methodOf Class name <br />
+ @static <br />
+ @name Method name <br />
+ @description Method description <br />
 
 ### Private method
- @methodOf Class name#
- @private
- @name Method name
- @description Method description
-
+ @methodOf Class name# <br />
+ @private <br />
+ @name Method name <br />
+ @description Method description <br />
 
 ### Event
  @memberOf Class name# <br />
  @name Event name <br />
  @event <br />
-
- @description Event description
+ @description Event description<br />
 
 ### Attributes convention
-`@memberOf Class name#`
-`* @name attrributes`
-`* @description`
-* <p><strong>Method</strong></p>
-* <ul>
-*    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
-*    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
-* </ul>
+ @memberOf Class name# <br />
+ @name attrributes <br />
+ @description <br />
+ <p><strong>Method</strong></p>
+ <ul>
+    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
+    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
+ </ul>
 
 
 ## Links
