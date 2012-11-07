@@ -3,7 +3,8 @@
 # JavaScript
 ## Space conventions
 exemple
-```If (ttt = 0) {
+```
+If (ttt = 0) {
     example: function (str) {
             return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
         }
@@ -27,14 +28,16 @@ For complete examples you can refer to [wegas-app.js](https://github.com/Heigvd/
 ## Comment conventions
 ### First file tag
 ``` 
- @ fileoverview <br />
- Eventual description of the JS file content <br />
- @ authors authors name <br />
+ @ fileoverview
+ Eventual description of the JS file content
+ @ authors authors name
 ```
 
 ### Class
- @name Class name <br />
- @class Class description <br />
+``` 
+ @name Class name
+ @class Class description
+``` 
 
 ### Extends class
  @name Class name <br />
