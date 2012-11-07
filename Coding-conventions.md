@@ -62,15 +62,13 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 
 
 ### Event
- @memberOf Class name> #
+ @memberOf Class name#
  @name Event name
-
  @event 
 
  @description Event description
 
 ### Attributes convention
-/**
 * @memberOf Class name#
 * @name attrributes
 * @description
@@ -79,7 +77,6 @@ For complete examples you can refer to wegas-app.js and wegas-editor.js files
 *    <li>base: Base Url for app, <i>default: /Wegas/</i></li>
 *    <li>layoutSrc : xxxxxxxxxxxxxxx</li>
 * </ul>
-*/
 
 
 ## Links
