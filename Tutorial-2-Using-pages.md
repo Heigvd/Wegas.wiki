@@ -13,13 +13,17 @@
                     "type": "VariableDisplay",
                     "label": "Combat skills",
                     "view": "text",
-                    "variable": "combatSkill",
+                    "variable": {
+                            "name": "combatSkill"
+                    },
                     "dataSource": "VariableDescriptor"
                 }, {
                     "type": "VariableDisplay",
                     "label": "Stamina",
                     "view": "text",
-                    "variable": "stamina",
+                    "variable": {
+                        "name": "stamina"
+                    },
                     "dataSource": "VariableDescriptor"
                 }
             ]}, {
