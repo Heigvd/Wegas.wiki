@@ -439,7 +439,7 @@ YUI.add( "wegas-book-fight", function ( Y ) {
                 ]}, {
                 "label":"pageLoader",
                 "type": "PageLoader",
-                "id": "maindisplayarea",
+                "pageLoaderId": "maindisplayarea",
                 "cssClass": "body",
                 "pageId": 2
             }]
