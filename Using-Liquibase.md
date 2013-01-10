@@ -19,6 +19,9 @@ referencePassword=123
 
 ##Usage examples##
 Using command line (assume: current directory is liquibase directory and liquibase.properties is set)
+
+Source: [Liquibase manual](http://www.liquibase.org/manual/command_line)
+
  * **generateChangeLog** Generate a complete changelog for target database and stores it in changeLogFile 
 ```
 liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
@@ -44,8 +47,6 @@ liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
 liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
   --changeLogFile="relativeToClasspathFile.xml" status
 ```
-
-Source: [Liquibase manual](http://www.liquibase.org/manual/command_line)
 
 ### Notes ###
  * Change log generation creates a changeSet for each change. It is possible to combine every changeSet into one changeSet.
