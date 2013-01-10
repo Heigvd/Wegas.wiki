@@ -53,3 +53,14 @@ liquibase --url="jdbc:postgresql://[targetserver]:5432/[targetdatabase]" \
  * Change log generation creates a changeSet for each change. It is possible to combine every changeSet into one changeSet.
  * To export data, add `--diffTypes="data"` to **generateChangeLog** command.
  * It is possible to apply two changeSets with the same checkSum, the set (file, author, id) has to be unique.
+
+
+## DB changes use case ##
+ * In PGAdmin, clear your database (drop and recreate your database or delete all table)
+ * In NetBeans, open file "persitence.xml" (wegas-core -> Other Source -> src/main/resources -> META-INF) and, in view "design", in section "General", change Table Generation Strategie to "create".
+ * Build project and run it (will create tables)
+ * Use liquibase command "diffChangeLog" between your new datatable and an older one (on your production server f.i.)
+ * Open file META-INF in your liquibase folder and copy the new xml file in the wegas file "dbchangelogs" (wegas-core -> Other Source -> src/main/resources in NetBean or \Wegas\wegas-core\src\main\resources in your files system)
+ * Add some commentaries in this file (what did these changes) and change is name by the current timestamp.
+ * Use liquibase command (changeLogSync) (to add this change in your database and don't try to make this change a second time).
+ * Your changelog is ready to use.
