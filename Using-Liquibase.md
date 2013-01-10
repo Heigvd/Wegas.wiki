@@ -6,11 +6,12 @@ _Command line usage_
 ```
 driver=org.postgresql.Driver
 # Path matching wegas root; JDBC driver
-classpath=[somepath]/Wegas/src/main/resources;postgresql-9.1-901.jdbc4.jar 
+classpath=postgresql-9.1-901.jdbc4.jar 
 url=jdbc:postgresql://localhost:5432/wegas_dev
 username=user
 password=123
-changeLogFile=META-INF/db.changelog.xml # default changelog to use, relative to classpath
+# default changelog to use, relative to classpath
+changeLogFile=db.changelog.xml
 ### DIFF params ###
 referenceUrl=jdbc:postgresql://localhost:5432/wegas_dev
 referenceUsername=user
@@ -24,27 +25,27 @@ Source: [Liquibase manual](http://www.liquibase.org/manual/command_line)
 
  * **generateChangeLog** Generate a complete changelog for target database and stores it in changeLogFile 
 ```
-liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+liquibase --url="jdbc:postgresql://[targetserver]:5432/[targetdatabase]" \
   --changeLogFile="ignoreClasspathFile.xml" generateChangeLog
 ```
  * **diffChangeLog** Generate a changelog between old database to new database and stores it in changeLogFile
 ```
-liquibase --url="jdbc:postresql://[oldserver]:5432/[olddatabase]" \
-  diffChangeLog --referenceUrl="jdbc:postresql://[newserver]:5432/[newdatabase]"
+liquibase --url="jdbc:postgresql://[oldserver]:5432/[olddatabase]" \
+  diffChangeLog --referenceUrl="jdbc:postgresql://[newserver]:5432/[newdatabase]"
 ```
  * **update** Use changeLogFile's changeSet to patch target database
 ```
-liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+liquibase --url="jdbc:postgresql://[targetserver]:5432/[targetdatabase]" \
   --changeLogFile="relativeToClasspathFile.xml" update
 ```
  * **changeLogSync** Update target database's version with changeLogFile. Those patches won't applie during further updates
 ```
-liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+liquibase --url="jdbc:postgresql://[targetserver]:5432/[targetdatabase]" \
   --changeLogFile="relativeToClasspathFile.xml" changeLogSync
 ```
  * **status** Check if changeLogFile's changeSets where applied
 ```
-liquibase --url="jdbc:postresql://[targetserver]:5432/[targetdatabase]" \
+liquibase --url="jdbc:postgresql://[targetserver]:5432/[targetdatabase]" \
   --changeLogFile="relativeToClasspathFile.xml" status
 ```
 
