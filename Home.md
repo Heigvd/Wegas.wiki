@@ -14,7 +14,7 @@ Copyright (C) 2012 School of Business and Engineering Vaud, http://www.heig-vd.c
 
 ### Documentation
 1. [[Navigateur – Lobby|Navigateur – Lobby]]
-1. [[Liquibase usage|Using Liquibase]]
+1. [[Using Liquibase and DB changes|Using Liquibase]]
 1. [[Coding-conventions | Coding-conventions]]
 
 ### Deprecated
