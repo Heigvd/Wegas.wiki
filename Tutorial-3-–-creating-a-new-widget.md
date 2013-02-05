@@ -97,7 +97,7 @@ monDe = new Y.Wegas.Dice({
 
   This is also what happens when these attributes are specified in the element type "Dice" in the file "Wegas-book-pages.json of this game Note that these attributes can have parameters (type, value, validator, getter and setter function, etc ...)
 
-  Ci-dessous, un exemple complet du widget « dice », prêt à l’utilisation, est présenté. Ce widget est   constitué d’un bouton (Y.Wegas.Button) (possédant un label et une info-bulle (tooltip) personnalisable) et d’éléments DOM permettant d’afficher la valeur résultante du jet de dé. Il est possible d’activer une animation affichants des valeurs d’aléatoire de dé.  Lorsque le dé est jeté, le widget « lance » (fire) un évenement « diceRolling » et lorsque le résultat final affiché (animation finit si elle est activée) est finit, un événement « diceRolled » est lancé. Le bouton permettant de « lancer » le dé est inutilisable pendant que le résultat est en train d’être calculé.
+  Below is a complete example of the widget "dice", ready for use. This widget consists of a button (Y.Wegas.Button) (with a  customizable label and a tooltype) and DOM elements to display the resulting value of a dice roll. It is possible to activate an animation which display random values ofthe rolling dice. When the die is cast, the widget "throw" (fire) an event "diceRolling" and when the end result is displayed (animation ended if it is enabled), an event "diceRolled" is launched. Button allow to "launch" the die is unusable while the result is being calculated.
 
   ```javascript
 YUI.add( "wegas-book-dice", function ( Y ) {
