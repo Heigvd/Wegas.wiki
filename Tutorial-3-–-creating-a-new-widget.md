@@ -60,10 +60,10 @@ YUI.add( "wegas-book-dice", function ( Y ) {
   La fonction « renderUI » doit être appelée la première fois qu’il est demandé d’afficher le contenu du   widget. Cette fonction demande en paramètre un sélecteur qui lui permet de savoir à quel endroit (nœud) du DOM s’afficher. Ce nœud du DOM sera la « Bounding Box » du widget.	
 Exemple d’appel : `monDe.render(‘.myClass’) ;`
 
-  La fonction « bindUI » est appelées automatiquement la première fois que l’objet est affiché (fin de la méthode « renderUI »). Il contient toutes les méthodes permettant d’agir sur le widget (surveillance des actions sur les boutons de l’interface par exemple.) 
+  The "bindUI" function is called automatically the first time the object is displayed (after the method "renderUI"). It contains all methods that act on the widget (monitoring of actions on buttons for example.)
 
-  La fonction « syncUI » n’est pas appelée automatiquement mais peut être appelée à chaque fois qu’un élément du widget doit être synchronisé (modification du contenu ou de l’affichage). Elle est souvent appelée après une action définie dans la fonction bindUI.
-Exemple d’appel : `monDe.sync() ;`
+  The "syncUI" is not called automatically but can be called whenever a widget elements must be synchronized (modifcation of the contents or of the display). It is often called after an action defined in the function bindUI.
+Example of call: `myDice.sync ()`
 
   Finalement, la fonction « destructor » est appelée automatiquement au moment de la destruction du widget. Elle permet de détruire proprement les fonctions et sous-widgets liés à ce widget.	
 Exemple d’appel : `monDe.destroy() ;`
