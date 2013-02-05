@@ -17,10 +17,9 @@
  * « Requires » is an array of references of the modules used by this widget.
  * « ws_provides » is the name of the required widget.
 
+2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements. </br>
 
-2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements.
-
-  La documentation détaillé de YUI sur les widget se trouve à se trouve à cette adresse :
+  A Detailed documentation on YUI widgets is located at:
 [http://yuilibrary.com/yui/docs/widget/](http://yuilibrary.com/yui/docs/widget/)
 
   Pour mieux comprendre le fonctionnement des widgets, créons un dé (widget « dice ») pour un jeu nommé « book »
