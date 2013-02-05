@@ -1,6 +1,6 @@
-1. Dans les onglets de navigation du projet Wegas ouvrez le dossier « Web Pages » et créez un dossier nommé *wegas–tuto*. La structure standard d'un project wegas est la suivante:
-  * **css** : contient la feuille de style de votre jeu.
-  * **db** : contient les fichiers JSON de Game Model (ou scénario) et Page (architecture des pages (ou interfaces) du jeu). A terme, toutes les données contenues dans ces fichiers seront créé à partir de l’éditeur en ligne de Wegas.
+1. In the navigation tabs of the Wegas project, open the "Web Pages" folder and create a new folder named *wegas-tuto*. The standard structure of a project Wegas is as follows:
+  * **css**: contains the styles sheets of your game 
+  * **db** : contains JSON files of Game Model (or scenario) and Page (architecture of pages (or interfaces) of the game). In a future version of Wegas, all the data contained in these files will be created from the online editor of Wegas.
   * **images** : contient les différentes images (de petites tailles) du projet. Les grandes images devront être uploadées depuis l’éditeur et stockées dans le « file repository ».
   * **js** : Ce dossier contiendra les widgets créé spécifique pour votre projet.
 De préférence, le nom de chacun des fichiers suit cette forme : « wegas-[nom du jeu]-[éventuel précision d’élément].[extension]. Le fichier « pages » du dossier db d’un jeu d’échecs se nommera donc « wegas- chess-pages.js ».
