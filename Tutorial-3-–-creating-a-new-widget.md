@@ -1,24 +1,24 @@
-1. La plupart des fichiers requis par le jeu (CSS, pages, variables, widget générales) seront chargés grâce, entre-autre, au fichier « Game Model ». Les widgets spécifiques au jeu ne seront envoyés dynamiquement au client uniquement qu’en spécifiant leur existence dans le fichier « wegas-loader.js ». Ce fichier se trouve dans les dossiers « Wegas/Web Pages/wegas-app/js ». Ce fichier contient une variable nommée « CONFIG » qui contient un objet avec une variable « groups ». Cette dernière contient la variable « module » qui contient tous les widgets qui peuvent être appelé. Pour ajouter un widget qui est propre à votre jeu, suivez l’exemple suivant (deux widgets ajoutés) :
+1. Most of the files required by the game (CSS pages, variables, widget general) will be charged by, among other, the game model file. Widgets specific to the game will be dynamically sent to the client if they existances are specified in the file "Wegas-loader.js." This file is located in the folder "Wegas / Web Pages / Wegas-app / js". This file contains a variable named "CONFIG" which contains an object with a variable "groups". This one contains the variable "module" that contains all the widgets that can be called. To add a widget that is unique to your game, use the following example (two widgets added):
 
     ```js
 /**book CYOA**/
 'wegas-book': {
     path: 'wegas-book/js/wegas-book-fight.js',
     requires:['wegas-book-fight', 'wegas-book-dice'],
-    ix_provides: "Fight"
+    ws_provides: "Fight"
 },                  
 'wegas-book-dice': {
      path: 'wegas-book/js/wegas-book-dice.js',
-     ix_provides: "Dice"
+     ws_provides: "Dice"
 },
     ```
- * La première ligne (‘wegas-book, wegas-book-dice’) est la référence du module contenant le widget à l’objet global « YUI ».
- * « Path » indique l’uri du module contenant le widget à ajouter.
- * « Requires » est un tableau de référence aux modules utilisé par ce widget.
- * « ix_provides » est le nom du widget requis.
+ * The first line (‘wegas-book, wegas-book-dice’) is the reference to the module containing the widget in the global object YUI.
+ * « Path » indicates the path (uri) of the module containing the widget to add.
+ * « Requires » is an array of references to the modules used by this widget.
+ * « ws_provides » is the reference's name of the widget required.
 
 
-2. Un widget est un composant d’interface graphique. Il s’agit d’un objet YUI qui permet de découper sont interface en éléments réutilisable.
+2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements.
 
   La documentation détaillé de YUI sur les widget se trouve à se trouve à cette adresse :
 [http://yuilibrary.com/yui/docs/widget/](http://yuilibrary.com/yui/docs/widget/)
