@@ -85,9 +85,9 @@
   * **name** is the name of your game model.
   * **scriptLibrary** Global scripts used by your game (here, no script is used)
   * **cssUri** is the relative path to access the CSS of your game.
-  * **widgetUri** est le chemin relatif permettant d’accéder au fichier « page » (la structure des interfaces) de votre jeu.
-  * **games** comportes les informations des parties (games), de leurs équipes (teams) et des joueurs (players). Les éléments **name** servent de token (mot-clef permettant, par exemple, de lier un joueur à une partie) et doivent être unique.
-  * **childVariableDescriptors** Les variables du jeu, il s’agit d’une liste d’objets VariableDescriptor. Les propriétés accessibles dans les classes java relatives (Wegas/source packages/…/persistence/[nom de la variable (descriptor ou instance)].java) ou plus simplement en créant la variable voulu dans l’éditeur puis en exportant le game model par client REST
+  * **widgetUri** is the relative path to access the file "page" (the structure of interfaces) of your game.
+  * **games** behave information of games, teams and players. Elements ** name ** is used as token (keyword used to link a player to a game) and must be unique.
+  * **childVariableDescriptors** Variables of the game model,  it is a list of objects VariableDescriptor. Variables involved, it is a list of objects VariableDescriptor. Properties are available in the java classes on (Wegas source / packages / ... / persistence / [name of the variable (descriptor or instance)]. Java) or simply by creating the desired variable in the editor and then exporting the game model by a REST client.
     * **scope** Le paramètre « scope » doit être présent pour chaque variable. Il indique s’il existera une instance de cette variable pour chaque joueur (‘’@class’’ : ‘’PlayerScope’’), pour chaque équipe (‘’@class’’ : ‘‘TeamScope’’) et pour chaque scénario (‘’@class’’ : ‘’GameScope’’).
 
 6. Go to <http://localhost:8080/Wegas/wegas-editor/view/lobby.html> where you will find your newly created game model. Select it and click on the game to edit it. You can find the player interface on <http://localhost:8080/Wegas/wegas-app/view/lobby.html>.
