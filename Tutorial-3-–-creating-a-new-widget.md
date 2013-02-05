@@ -17,23 +17,22 @@
  * « Requires » is an array of references of the modules used by this widget.
  * « ws_provides » is the name of the required widget. </br>
 
- 2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements. </br>
+2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements. </br>
 
   A Detailed documentation on YUI widgets is located at:
 [http://yuilibrary.com/yui/docs/widget/](http://yuilibrary.com/yui/docs/widget/)
 
-  Pour mieux comprendre le fonctionnement des widgets, créons un dé (widget « dice ») pour un jeu nommé « book »
-  Les widgets créés pour Wegas héritent du widget de base de YUI. Pour créer un widget,
-créez un nouveau fichier « wegas-book-dice.js » puis ajoutez  votre module (qui contiendra votre widget) dans l’objet global « YUI » en écrivant cette ligne :
+  To better understand how the widgets works, we will create a dice (widget "dice") for a game called "book"
+ Widgets created for Wegas inherit from the basic widget of YUI. To create a widget,create a new file "Wegas-book-dice.js" then add your module (containing your widget) in the global object "YUI" by writing this line:
 
   ```js
 YUI.add( "wegas-book-dice", function ( Y ) {
 };
   ```
 
-  La fonction « add » demande deux paramètres : le nom du module auquel on veut ajouter une fonction (votre widget) et cette  fonction. Il est également possible, après la fonction, d’ajouter la version minimum de YUI pour utiliser ce widget ainsi qu’un tableau des éléments requis par le widget (inutile ici car déjà précisé dans le loader).
+  The "add" function require two parameters: the name of the module you want to add a function and the function. It is also possible after the function, to add the minimum version of YUI to use in this widget and an array of items required by the widget (useless here beacause it's already specified in the loader).
 
-  Dans la fonction, il généralement écrit en tout premier simplement « "use strict"; ». Cette ligne permet de préciser que chaque erreur doit être relevée par le navigateur. Ceci permet de corriger plus facilement les problèmes qui peuvent survenir lors de la création d’un widget. 
+  In this function, it's usually written (in first) "" use strict ";". This line is used to specify that each error must be read by the browser. This allows you to more easily correct problems that may occur when you creating the widget.
   
   Ensuite, certaine variable globale du module (ou de la fonction) sont précisé. En général, seul deux variables globales sont précisés : La variable « CONTENTBOX » qui permet de simplifié l’accès à l’élément du DOM qui entoure les widgets (la boundingbox deuxième élément DOM existant autour de chaque widget) peut aussi être précisé) et la variable Dice (dans notre cas) qui contiendra le widget du même nom.
 Avant de rentrer dans le cœur du widget, il est important de préciser le « namespace » du widget et donc l’endroit où cet élément sera accessible.
