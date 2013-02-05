@@ -80,11 +80,11 @@
 }
 ```
 
-  Ce ficher permet de créer un object com.wegas.core.persistence.GameModel avec les propriétés suivantes:
-  * **@class** sert à préciser quel est ce fichier.
-  * **name** est le nom de votre jeu.
-  * **scriptLibrary** hashmap des scripts globaux utilisé par votre jeu (ici, aucun script n’est utilisé).
-  * **cssUri** est le chemin relatif permettant d’accéder au CSS de votre jeu.
+  This JSON can be savec in the "db" folder of your project, It create a game model with the following properties:
+  * **@class** serves to clarify what is this file.
+  * **name** is the name of your game model.
+  * **scriptLibrary** Global scripts used by your game (here, no script is used)
+  * **cssUri** is the relative path to access the CSS of your game.
   * **widgetUri** est le chemin relatif permettant d’accéder au fichier « page » (la structure des interfaces) de votre jeu.
   * **games** comportes les informations des parties (games), de leurs équipes (teams) et des joueurs (players). Les éléments **name** servent de token (mot-clef permettant, par exemple, de lier un joueur à une partie) et doivent être unique.
   * **childVariableDescriptors** Les variables du jeu, il s’agit d’une liste d’objets VariableDescriptor. Les propriétés accessibles dans les classes java relatives (Wegas/source packages/…/persistence/[nom de la variable (descriptor ou instance)].java) ou plus simplement en créant la variable voulu dans l’éditeur puis en exportant le game model par client REST
