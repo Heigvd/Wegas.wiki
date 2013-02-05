@@ -76,6 +76,7 @@
         }]
 }]
 ```
+ A page must contains a page id, can be contains a label, a css class, a type (the name of the widget used in this page, use "List" widget to have severals widgets in a page) and some "content parameter" as you can see. A page can contain a special widget named "pageLoader". This widget is used to have sub-page. To find out which parameters can be given at a widget, see the "ATTRS" object in corresponding widget.
 
 2. Edit your page css in the *wegas-tuto/db/wegas-tuto.css* file with the following: 
 ```css
