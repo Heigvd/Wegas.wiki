@@ -1,10 +1,10 @@
 1. In the navigation tabs of the Wegas project, open the "Web Pages" folder and create a new folder named *wegas-tuto*. The standard structure of a project Wegas is as follows:
   * **css**: contains the styles sheets of your game 
   * **db** : contains JSON files of Game Model (or scenario) and Page (architecture of pages (or interfaces) of the game). In a future version of Wegas, all the data contained in these files will be created from the online editor of Wegas.
-  * **images** : contient les différentes images (de petites tailles) du projet. Les grandes images devront être uploadées depuis l’éditeur et stockées dans le « file repository ».
-  * **js** : Ce dossier contiendra les widgets créé spécifique pour votre projet.
-De préférence, le nom de chacun des fichiers suit cette forme : « wegas-[nom du jeu]-[éventuel précision d’élément].[extension]. Le fichier « pages » du dossier db d’un jeu d’échecs se nommera donc « wegas- chess-pages.js ».
-  Si vous avez un doute sur les structures des fichiers ou du contenu d’un fichier en général, n’hésitez pas à aller voir comment est fait un autre projet déjà créé.<br/>   
+  * **images** : contains various images (small size) of the project, all game model will share these images. Large images will must be uploaded from the editor and stored in the "file repository".
+  * **js** : This folder will contain widgets created specifically for your project.Preferably, the name of each file follows this format: "Wegas-[game name]-[potential accuracy of item].[Extension]. Thus, for instance, the widget "piece" for a chess game will be named "wegas-chess-piece.js."
+
+  If you have any doubt about the structures of the files or the contents of a file, don't hesitate to see how it's done in an another project of Wegas <br/>
       
 2. Create a *wegas-tuto/css/wegas-tuto.css* file.
 
