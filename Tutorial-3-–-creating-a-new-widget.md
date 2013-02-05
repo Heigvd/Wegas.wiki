@@ -12,13 +12,13 @@
      ix_provides: "Dice"
 },
     ```
- * La première ligne (‘wegas-book, wegas-book-dice’) est la référence du module contenant le widget à l’objet global « YUI ».
- * « Path » indique l’uri du module contenant le widget à ajouter.
- * « Requires » est un tableau de référence aux modules utilisé par ce widget.
- * « ix_provides » est le nom du widget requis.
+ * The first line (‘wegas-book, wegas-book-dice’) is a reference to the module (containing the widget) in the global obect YUI.
+ * « Path » indicate the path (uri) of the module containing the widget to add.
+ * « Requires » is an array of references of the modules used by this widget.
+ * « ws_provides » is the name of the required widget.
 
 
-2. Un widget est un composant d’interface graphique. Il s’agit d’un objet YUI qui permet de découper sont interface en éléments réutilisable.
+2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements.
 
   La documentation détaillé de YUI sur les widget se trouve à se trouve à cette adresse :
 [http://yuilibrary.com/yui/docs/widget/](http://yuilibrary.com/yui/docs/widget/)
