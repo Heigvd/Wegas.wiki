@@ -71,7 +71,7 @@ Example call: `myDice.destroy ()`
   It is of course possible to create variables and methods specific to this widget.
 
 
-  Le deuxième objet (de la méthode Y.Base.create()), les attributs est un liste de paramètres comme représenté ci-dessous :
+  The second object (of the method Y.Base.create ()) is a list of parameters (ATTRS) as shown below:
 
   ```javascript
 ATTRS : {
@@ -86,7 +86,7 @@ ATTRS : {
 }
   ```
 
-  Ces attributs peuvent être précisés lors de la création du widget. Par exemple en faisant :
+  These attributes can be specified when creating the widget. For example by:
 
   ```js
 monDe = new Y.Wegas.Dice({
