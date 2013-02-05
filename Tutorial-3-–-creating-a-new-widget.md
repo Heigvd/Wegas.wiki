@@ -58,7 +58,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
   The "init" function is automatically called once when the widget is created. It acts as constructor of the widget. Example of call: `myDice =  new Y.Wegas.Dice() ;`
 
   La fonction « renderUI » doit être appelée la première fois qu’il est demandé d’afficher le contenu du   widget. Cette fonction demande en paramètre un sélecteur qui lui permet de savoir à quel endroit (nœud) du DOM s’afficher. Ce nœud du DOM sera la « Bounding Box » du widget.	
-Exemple d’appel : `monDe.render(‘.myClass’) ;`
+Example of call: `myDice.render(‘.myClass’) ;`
 
   The "bindUI" function is called automatically the first time the object is displayed (after the method "renderUI"). It contains all methods that act on the widget (monitoring of actions on buttons for example.)
 
