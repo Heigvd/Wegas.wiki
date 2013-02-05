@@ -87,6 +87,6 @@
   * **cssUri** is the relative path to access the CSS of your game.
   * **widgetUri** is the relative path to access the file "page" (the structure of interfaces) of your game.
   * **games** behave information of games, teams and players. Elements ** name ** is used as token (keyword used to link a player to a game) and must be unique.
-  * **childVariableDescriptors** Variables of the game model,  it is a list of objects VariableDescriptor. Variables involved, it is a list of objects VariableDescriptor. Properties can be see in the java classes on (Wegas source / packages / ... / persistence / [name of the variable (descriptor or instance)]. Java) , by creating the desired variable in the editor and then exporting the game model by a REST client or by loocking in an other wegas project. <br/>
-
+  * **childVariableDescriptors** Variables of the game model,  it is a list of objects VariableDescriptor. Variables involved, it is a list of objects VariableDescriptor. Properties can be see in the java classes on (Wegas source / packages / ... / persistence / [name of the variable (descriptor or instance)]. Java) , by creating the desired variable in the editor and then exporting the game model by a REST client or by loocking in an other wegas project.
+<br/>
 5. Go to <http://localhost:8080/Wegas/wegas-editor/view/lobby.html> where you will find your newly created game model. Select it and click on the game to edit it. You can find the player interface on <http://localhost:8080/Wegas/wegas-app/view/lobby.html>.
