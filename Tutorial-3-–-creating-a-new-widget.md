@@ -65,10 +65,10 @@ Exemple d’appel : `monDe.render(‘.myClass’) ;`
   The "syncUI" is not called automatically but can be called whenever a widget elements must be synchronized (modifcation of the contents or of the display). It is often called after an action defined in the function bindUI.
 Example of call: `myDice.sync ()`
 
-  Finalement, la fonction « destructor » est appelée automatiquement au moment de la destruction du widget. Elle permet de détruire proprement les fonctions et sous-widgets liés à ce widget.	
-Exemple d’appel : `monDe.destroy() ;`
+  Finally, the "destructor" function is called automatically at the destruction of the widget. It can destroy itself functions and sub-widgets associated with this widget.
+Example call: `myDice.destroy ()`
 
-  A cela, il est bien sûre possible de créer les méthodes et variables propres à ce widget.
+  It is of course possible to create variables and methods specific to this widget.
 
 
   Le deuxième objet (de la méthode Y.Base.create()), les attributs est un liste de paramètres comme représenté ci-dessous :
