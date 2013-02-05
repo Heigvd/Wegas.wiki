@@ -36,8 +36,7 @@ YUI.add( "wegas-book-dice", function ( Y ) {
   
   Then some global variable of the module (or of the function) are specified. In general, only two global variables are specified: The variable "CONTENTBOX" which allows simplified access to the DOM element that surrounds the widgets (a second element  existe around the widget: it's the bounding box) and the Dice variable (in our case) that will contain the widget of the same name. Before getting into the heart of the widget, it's important to specify the "namespace" of the widget and therefore where the item will be accessible.
 
-  Après cela, il est possible de créer le widget en lui-même et assigné à notre variable « Dice ». Pour cela une méthode « Y.Base.create() » existe et doit être inscrite dans notre élément globale « Dice » Cette méthode prends en paramètre le nom de notre widget (identique au module puisque ce dernier ne contient qu’un widget), le widget parent (Y.Widget) ainsi qu’un tableau de widget dont les attributs (ATTRS) et méthodes seront automatiquement ajouté à celui-ci. Les deux derniers paramètres sont deux objets : les méthodes et les attributs propres à votre nouveau widget que nous détaillerons ci-après.
-Votre widget doit maintenant ressembler à ceci :
+  After that, it is possible to create the widget itself and assigned it to our variable "Dice". For this, a method "Y.Base.create ()" exists and must be registered in our global element "Dice" This method take as parameter the name of our widget (same  as the module's name because the module contains only one widget) the parent widget (Y.Widget), an array of extensions (widgets with attributes (ATTRS) and methods will be automatically added to it). The last two parameters are two objects: the methods and the attributes of your new widget. We detail this below.Your widget should now look like this:
 
   ```js
 YUI.add( "wegas-book-dice", function ( Y ) {
