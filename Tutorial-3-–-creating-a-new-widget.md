@@ -15,9 +15,9 @@
  * The first line (‘wegas-book, wegas-book-dice’) is a reference to the module (containing the widget) in the global obect YUI.
  * « Path » indicate the path (uri) of the module containing the widget to add.
  * « Requires » is an array of references of the modules used by this widget.
- * « ws_provides » is the name of the required widget.
+ * « ws_provides » is the name of the required widget. </br>
 
-2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements. </br>
+ 2. A widget is a GUI component. It is a YUI object that can cut an interface in reusable elements. </br>
 
   A Detailed documentation on YUI widgets is located at:
 [http://yuilibrary.com/yui/docs/widget/](http://yuilibrary.com/yui/docs/widget/)
