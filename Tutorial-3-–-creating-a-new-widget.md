@@ -50,16 +50,15 @@ YUI.add( "wegas-book-dice", function ( Y ) {
 });
   ```
 
-  Il est maintenant possible de créer le widget en lui-même.
+  It is now possible to create the widget itself.
 
 
-  L’objet contenant les « méthodes » du widget vous laisse le libre choix de ce que vous voulez créer.  5 méthode représentant le cycle de vie d’un widget et hérité de « Y.Widget » sont néanmoins souvent redéfinit. Il s’agit des fonctions « initializer », « renderUI », « bindUI », « syncUI » et « destructor ».
+  The object containing the "methods" widget lets you freely choose what you want to create. 5 methods representing the life cycle of the widget and inherited from "Y.Widget" can be redefined. These functions are "initializer", "renderUI", "bindUI", "syncUI" and "destructor".
  
-  La fonction « init » est appelée automatiquement une seule fois au moment de la création du widget. Il fait office de constructeur du widget.	
-Exemple d’appel : `monDe = new Y.Wegas.Dice() ;`
+  The "init" function is automatically called once when the widget is created. It acts as constructor of the widget. Example of call: `myDice =  new Y.Wegas.Dice() ;`
 
   La fonction « renderUI » doit être appelée la première fois qu’il est demandé d’afficher le contenu du   widget. Cette fonction demande en paramètre un sélecteur qui lui permet de savoir à quel endroit (nœud) du DOM s’afficher. Ce nœud du DOM sera la « Bounding Box » du widget.	
-Exemple d’appel : `monDe.render(‘.maclass’) ;`
+Exemple d’appel : `monDe.render(‘.myClass’) ;`
 
   La fonction « bindUI » est appelées automatiquement la première fois que l’objet est affiché (fin de la méthode « renderUI »). Il contient toutes les méthodes permettant d’agir sur le widget (surveillance des actions sur les boutons de l’interface par exemple.) 
 
