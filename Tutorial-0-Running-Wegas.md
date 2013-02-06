@@ -6,7 +6,7 @@ Glassfish
     - (Netbeans) right click on server >> properties >> check enable comet
 *   *optional* Enable websocket support:
     - asadmin set configs.config.server-config.network-config.protocols.protocol.http-listener-1.http.websockets-support-enabled=true
-*   Put a _systemsettings.properties_ file in the classpath (domain1/lib/classes). Base model :
+*   Put a _systemsettings.properties_ file in the classpath (domain1/lib/classes). This file contains system dependant and private properties. Base model :
 ```
 ########
 # Mail #
