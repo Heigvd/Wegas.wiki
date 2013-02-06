@@ -6,6 +6,23 @@ Glassfish
     - (Netbeans) right click on server >> properties >> check enable comet
 *   *optional* Enable websocket support:
     - asadmin set configs.config.server-config.network-config.protocols.protocol.http-listener-1.http.websockets-support-enabled=true
+*   Put a _systemsettings.properties_ file in the classpath (domain1/lib/classes). Base model :
+```
+########
+# Mail #
+########
+mail.smtp.host=smtp.gmail.com
+mail.smtp.username=[user]
+mail.smtp.password=[password]
+mail.smtp.auth=true
+mail.smtp.starttls.enable=false
+mail.smtp.port=465
+
+#######
+# JCR #
+#######
+jcr.repository.basedir=[...]glassfish3/glassfish/domains/domain1/JRFile
+```
 *   (Netbeans) Right-click on project and click on *Run*
 
 PostgreSQL
@@ -22,7 +39,7 @@ PostgreSQL
 
 Apache Jackrabbit
 ------------------------
-*   Copy *WEGASSRC*/src/main/setup/JRFile to _file.dir_ property (this property may be set in Glassfish admin console *server->properties*).
+*   Copy *WEGASSRC*/src/main/setup/JRFile to _jcr.repository.basedir_ property (property specified in systemsettings.properties).
 *   Create database *jcr* with owner *user* in PostgreSQL.
 *   **_(Deprecated)_** Download Java Content Repository API from http://repo1.maven.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.jar, place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/ and restart Glassfish
 *   **_(Deprecated)_** Download from http://www.apache.org/dyn/closer.cgi/jackrabbit/2.4.2/jackrabbit-jca-2.4.2.rar
