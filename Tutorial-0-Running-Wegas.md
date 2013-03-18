@@ -2,12 +2,13 @@ Glassfish
 ------------------------
 *   Install JDK >= 1.7.0
 *   Install Glassfish v >= 3.1.2, full profile
+*   *optional* Put a _wegas-override.properties_ file in the classpath (domain1/lib/classes). This file will override _wegas.properties_. Typically contains system dependant and private properties.
+
+<!--
 *   *optional* Enable comet support:
     - (Netbeans) right click on server >> properties >> check enable comet
 *   *optional* Enable websocket support:
-    - asadmin set configs.config.server-config.network-config.protocols.protocol.http-listener-1.http.websockets-support-enabled=true
-*   *optional* Put a _wegas-override.properties_ file in the classpath (domain1/lib/classes). This file will override _wegas.properties_. Typically contains system dependant and private properties.
-*   (Netbeans) Right-click on project and click on *Run*
+    - asadmin set configs.config.server-config.network-config.protocols.protocol.http-listener-1.http.websockets-support-enabled=true-->
 
 PostgreSQL
 ------------------------
@@ -25,9 +26,10 @@ Apache Jackrabbit
 ------------------------
 *   Copy *WEGASSRC*/src/main/setup/JRFile to _jcr.repository.basedir_ property (property specified in wegas.properties or wegas-override.properties).
 *   Create database *jcr* with owner *user* in PostgreSQL.
+<!--
 *   **_(Deprecated)_** Download Java Content Repository API from http://repo1.maven.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.jar, place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/ and restart Glassfish
 *   **_(Deprecated)_** Download from http://www.apache.org/dyn/closer.cgi/jackrabbit/2.4.2/jackrabbit-jca-2.4.2.rar
-*   **_(Deprecated)_** Deploy this file on Glassfish (Go to *http://localhost:4848/* >> *Applications* >> *Deploy...* )
+*   **_(Deprecated)_** Deploy this file on Glassfish (Go to *http://localhost:4848/* >> *Applications* >> *Deploy...* )-->
 
 Github
 ------------------------
@@ -52,3 +54,4 @@ In the NetBeans installation directory (e.g. C:\Program Files\NetBeans 7.x), edi
    -J-XX:+UseConcMarkSweepGC -J-XX:+CMSClassUnloadingEnabled -J-XX:+CMSPermGenSweepingEnabled
 *  *optional* If you ever connect through a VPN, the following JVM setting will prevent connection refusals when accessing network resources (e.g. SVN and Maven repositories) through the IDE:
    -J-Djava.net.preferIPv4Stack=true
+*   (Netbeans) Right-click on project and click on *Run*
