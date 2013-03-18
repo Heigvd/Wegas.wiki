@@ -14,23 +14,23 @@ PostgreSQL
 ------------------------
 *   Download and install http://www.postgresql.org/download/
 *   Create a user with username *user* and password *123*.
-*   Create *wegas_dev* (and *wegas_test*) databases with owner *user*.
+*   Create *wegas_dev*, *wegas_test*, *wegas_it* and *jcr* databases with owner *user*.
 *   Download JDBC PostgreSQL driver (most likely 9.1-901 JDBC 4) from http://jdbc.postgresql.org/download.html and place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
 *   Create PostgreSQL Connection pool
     *(not required if launching from Netbeans, since it will automatically use glassfish-resources.xml)*
     - asadmin create-jdbc-connection-pool --datasourceclassname org.postgresql.ds.PGSimpleDataSource --restype javax.sql.DataSource --property portNumber=5432:password=123:user=user:serverName=localhost:databaseName=wegas_dev jdbc/wegas_dev_pool
     - asadmin ping-connection-pool jdbc/wegas_dev_pool
-    - asadmin create-jdbc-resource --connectionpoolid jdbc/wegas_dev_pool jdbc/wegas_dev
+    - asadmin create-jdbc-resource --connectionpoolid jdbc/wegas_dev_pool jdbc/wegas_dev  
 
+<!--  
 Apache Jackrabbit
-------------------------
-*   Copy *WEGASSRC*/src/main/setup/JRFile to _jcr.repository.basedir_ property (property specified in wegas.properties or wegas-override.properties).
+  ------------------------
+*   Copy *WEGASSRC*/wegas-app/src/main/setup/JRFile to _jcr.repository.basedir_ property (property specified in wegas.properties or wegas-override.properties).
 *   Create database *jcr* with owner *user* in PostgreSQL.
-
-<!--
 *   **_(Deprecated)_** Download Java Content Repository API from http://repo1.maven.org/maven2/javax/jcr/jcr/2.0/jcr-2.0.jar, place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/ and restart Glassfish
 *   **_(Deprecated)_** Download from http://www.apache.org/dyn/closer.cgi/jackrabbit/2.4.2/jackrabbit-jca-2.4.2.rar
-*   **_(Deprecated)_** Deploy this file on Glassfish (Go to *http://localhost:4848/* >> *Applications* >> *Deploy...* )-->  
+*   **_(Deprecated)_** Deploy this file on Glassfish (Go to *http://localhost:4848/* >> *Applications* >> *Deploy...* )
+-->  
 
 Github
 ------------------------
