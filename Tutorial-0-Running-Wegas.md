@@ -1,7 +1,7 @@
 Glassfish
 ------------------------
 *   Install JDK >= 1.7.0
-*   Install Glassfish v >= 3.1.2, full profile
+*   Install Glassfish version 3.1.2.2, full profile
 *   *optional* Put a _wegas-override.properties_ file in the classpath (GLASSFISHINSTALL/domains/YOURDOMAIN/lib/classes). This file will override _wegas.properties_. Typically contains system dependant and private properties.
 
 <!--
