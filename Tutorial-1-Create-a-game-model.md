@@ -22,20 +22,10 @@
 {
     "@class": "GameModel",
     "name": "Book",
-    "cssUri":"wegas-tuto/css/wegas-tuto.css",
-    "widgetsUri":"wegas-tuto/db/wegas-tuto-pages.json",
-    "games": [{
-        "@class": "Game",
-        "name": "First game",
-        "teams": [{
-            "@class": "Team",
-            "name": "Red",
-            "players": [{
-                "@class": "Player",
-                "name": "Jo"
-            }]
-        }]
-    }],
+    "properties": {
+        "cssUri":"wegas-book/css/wegas-book.css",
+        "pagesUri":"wegas-book/db/wegas-book-pages.json?"
+    },
     "childVariableDescriptors":[{
         "@class":"NumberDescriptor",
         "name":"combatSkill",
@@ -50,7 +40,7 @@
         },
         "minValue":1,
         "maxValue":20
-    },{
+    }, {
         "@class":"NumberDescriptor",
         "name":"stamina",
         "editorLabel":"Vigueur",
