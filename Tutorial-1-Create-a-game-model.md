@@ -17,7 +17,9 @@
         }]
 ```
 
-4. Create a new game by sending the following json to [http://localhost:8080/Wegas/rest/GameModel/](http://localhost:8080/Wegas/rest/GameModel/) using *POST* method and *application/json* content-type.
+3. Login in on home page (http://localhost:8080/Wegas) using the default admin account (username: root@root.com, password: 1234 )
+
+4. Create a new game by sending the following json to [http://localhost:8080/Wegas/rest/GameModel/](http://localhost:8080/Wegas/rest/GameModel/) using *POST* method and *application/json* for the *Content-type* header parameter.
 ```json
 {
     "@class": "GameModel",
