@@ -21,6 +21,12 @@ PostgreSQL
     - asadmin create-jdbc-connection-pool --datasourceclassname org.postgresql.ds.PGSimpleDataSource --restype javax.sql.DataSource --property portNumber=5432:password=123:user=user:serverName=localhost:databaseName=wegas_dev jdbc/wegas_dev_pool
     - asadmin ping-connection-pool jdbc/wegas_dev_pool
     - asadmin create-jdbc-resource --connectionpoolid jdbc/wegas_dev_pool jdbc/wegas_dev  
+*   Edit file *pg_hba.conf* in *POSTGRESINSTALL/data/* folder and replace the lines
+  * `host	all	all	127.0.0.1/32	md5`
+  * `host	all	all	::1/128	md5`
+* By these lines
+  * `host	all	all	127.0.0.1/32	trust`
+  * `host	all	all	::1/128	trust`
 
 <!--  
 Apache Jackrabbit
