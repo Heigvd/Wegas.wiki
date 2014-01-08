@@ -7,8 +7,9 @@ Web Game Authoring system is a Jee-based framework for multiplayer web-games dev
 1. [[Creating a new widget|Tutorial 3 – Creating a new widget]]
 
 ### Documentation
-1. [[Using Liquibase and DB changes|Using Liquibase and DB changes]]
-1. [[Coding-conventions | Coding-conventions]]
+1. [[Using Liquibase and DB changes]]
+1. [[Coding-conventions]]
+1. [[UI Elements]]
 
 ### Deprecated
 1. [[Navigateur – Lobby|Navigateur – Lobby]]
