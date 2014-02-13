@@ -44,12 +44,12 @@ Github
 *  git config --global user.name "Your Name"
 *  git config --global user.email YourMail
 *  Clone Wegas repository and modules:
-    ```   
-    $ git clone git://github.com/Heigvd/Wegas.git Wegas
-    $ cd Wegas
-    $ git submodule init
-    $ git submodule update
-    ```
+```bash
+git clone git://github.com/Heigvd/Wegas.git Wegas
+cd Wegas
+git submodule init
+git submodule update
+```
 Netbeans
 ------------------------
 In the NetBeans installation directory (e.g. C:\Program Files\NetBeans 7.x), edit the etc\netbeans.conf startup configuration. (On both Windows 7 and Linux, you will need to edit the permissions on this file to grant your user the rights to modify it.)
