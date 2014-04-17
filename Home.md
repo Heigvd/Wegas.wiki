@@ -4,7 +4,7 @@ Web Game Authoring system is a Jee-based framework for multiplayer web-games dev
 1. [[Architecture overview|Architecture - Overview]]
 1. [[UML|Architecture - UML]]
 1. [[Using Liquibase and DB changes]]
-1. [[Coding-conventions]]
+1. [[Coding conventions]]
 
 
 ### Tutorials
