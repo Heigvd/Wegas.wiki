@@ -53,7 +53,10 @@ git submodule update
 
 Run application
 ------------------------
-*   (Netbeans) Right-click on project and click on *Run*
+*   Netbeans
+ * Right-click on wegas-project and click *build skip-test* in the *custom* menu
+ * Right-click on wegas-app and click *run*
+  
 *   Post editor pages
     1. Open file wegas-app/db/wegas-app-pages.json
     2. Sending json to [http://localhost:8080/Wegas/rest/GameModel/0/Page](http://localhost:8080/Wegas/rest/GameModel/0/Page) using POST method and application/json for the Content-type header parameter.
