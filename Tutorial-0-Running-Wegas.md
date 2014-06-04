@@ -50,7 +50,15 @@ cd Wegas
 git submodule init
 git submodule update
 ```
-Netbeans
+
+Run application
+------------------------
+*   (Netbeans) Right-click on project and click on *Run*
+*   Post editor pages
+    1. Open file wegas-app/db/wegas-app-pages.json
+    2. Sending json to [http://localhost:8080/Wegas/rest/GameModel/0/Page](http://localhost:8080/Wegas/rest/GameModel/0/Page) using POST method and application/json for the Content-type header parameter.
+
+Netbeans config.
 ------------------------
 In the NetBeans installation directory (e.g. C:\Program Files\NetBeans 7.x), edit the etc\netbeans.conf startup configuration. (On both Windows 7 and Linux, you will need to edit the permissions on this file to grant your user the rights to modify it.)
 
@@ -64,4 +72,3 @@ In the NetBeans installation directory (e.g. C:\Program Files\NetBeans 7.x), edi
    -J-XX:+UseConcMarkSweepGC -J-XX:+CMSClassUnloadingEnabled -J-XX:+CMSPermGenSweepingEnabled
 *  *optional* If you ever connect through a VPN, the following JVM setting will prevent connection refusals when accessing network resources (e.g. SVN and Maven repositories) through the IDE:
    -J-Djava.net.preferIPv4Stack=true
-*   (Netbeans) Right-click on project and click on *Run*
