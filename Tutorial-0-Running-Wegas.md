@@ -38,7 +38,7 @@ asadmin create-jdbc-resource --connectionpoolid jdbc/wegas_dev_pool jdbc/wegas_d
 Put a _wegas-override.properties_ file in the classpath (GLASSFISHINSTALL/domains/YOURDOMAIN/lib/classes). This file will override _wegas.properties_. Typically contains system dependant and private properties.
 
 
-Netbeans config.
+Netbeans configuration
 ------------------------
 In the NetBeans installation directory (e.g. C:\Program Files\NetBeans 7.x), edit the etc\netbeans.conf startup configuration. (On both Windows 7 and Linux, you will need to edit the permissions on this file to grant your user the rights to modify it.)
 
