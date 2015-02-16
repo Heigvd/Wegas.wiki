@@ -1,7 +1,7 @@
 Installing Wegas
 ------------------------
-*   Install JDK >= 1.7.0
-*   Install Glassfish version 3.1.2.2, full profile
+*   Install JDK >= 1.8.0
+*   Install Glassfish version 4.1, full profile
 *   Install PostgreSQL: http://www.postgresql.org/download/
 *   Create a user with username *user* and password *1234*.
 *   Create *wegas_dev*, *wegas_test* and *wegas_jcr* databases with owner *user*.
