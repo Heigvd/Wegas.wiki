@@ -6,8 +6,9 @@ Installing Wegas
 *   Create a user with username *user* and password *1234*.
 *   Create *wegas_dev*, *wegas_test* and *wegas_jcr* databases with owner *user*.
 *   Download JDBC PostgreSQL driver (http://jdbc.postgresql.org/download.html) and place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
-*  Install and set up git: [http://help.github.com/win-set-up-git/]
-*  Clone Wegas repository and modules:
+*   For local installation (ie not mavec release-profile) Download ehcache-2.9.0.jar and slf4j-api-1.7.7.jar and place them in GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
+*   Install and set up git: [http://help.github.com/win-set-up-git/]
+*   Clone Wegas repository and modules:
 ```bash
 git clone git://github.com/Heigvd/Wegas.git Wegas
 cd Wegas
