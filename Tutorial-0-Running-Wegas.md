@@ -43,7 +43,7 @@ Advanced configuration
 ```
 asadmin create-jdbc-connection-pool --datasourceclassname org.postgresql.ds.PGSimpleDataSource \
     --restype javax.sql.DataSource \
-    --property portNumber=5432:password=123:user=user:serverName=localhost:databaseName=wegas_dev jdbc/wegas_dev_pool
+    --property portNumber=5432:password=1234:user=user:serverName=localhost:databaseName=wegas_dev jdbc/wegas_dev_pool
 asadmin ping-connection-pool jdbc/wegas_dev_pool
 asadmin create-jdbc-resource --connectionpoolid jdbc/wegas_dev_pool jdbc/wegas_dev  
 ```
