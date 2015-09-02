@@ -1,7 +1,7 @@
 Installing Wegas
 ------------------------
 *   Install JDK >= 1.8.0
-*   Install Payara >= 4.1, full profile: http://www.payara.co.uk/downloads
+*   Install Payara (not glassfish!!!) >= 4.1, full profile: http://www.payara.co.uk/downloads
 *   Install PostgreSQL: http://www.postgresql.org/download/
 *   Create a user with username *user* and password *1234*.
 *   Create *wegas_dev*, *wegas_test* and *wegas_jcr* databases with owner *user*.
