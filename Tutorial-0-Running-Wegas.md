@@ -2,11 +2,11 @@ Installing Wegas
 ------------------------
 * Install JDK >= 1.8.0
 * Install Payara (not glassfish!!!) >= 4.1, full profile: http://www.payara.co.uk/downloads
- * JaxbAnnotation fix: put jackson-module-jaxb-annotations-*VERSION*.jar in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/autodeploy/bundles/
+ * JaxbAnnotation fix: put jackson-module-jaxb-annotations-*VERSION*.jar in GLASSFISHINSTALL*/domains/*YOURDOMAIN*/autodeploy/bundles/ (https://java.net/jira/browse/GLASSFISH-21141)
 * Install PostgreSQL: http://www.postgresql.org/download/
  * Create a user with username *user* and password *1234*.
  * Create *wegas_dev*, *wegas_test* and *wegas_jcr* databases with owner *user*.
- * Download JDBC PostgreSQL driver (http://jdbc.postgresql.org/download.html) and place it in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
+ * Download JDBC PostgreSQL driver (http://jdbc.postgresql.org/download.html) and place it in GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
 *   For local installation (ie not maven release-profile) Download ehcache-2.9.0.jar and slf4j-api-1.7.7.jar and place them in GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/ and edit GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/classes/ehcache.xml to 
 ```xml
 <ehcache xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://ehcache.org/ehcache.xsd" updateCheck="false" monitoring="autodetect" dynamicConfig="false" name='Wegas EHCache'>
