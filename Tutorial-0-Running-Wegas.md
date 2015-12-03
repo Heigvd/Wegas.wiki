@@ -2,6 +2,7 @@ Installing Wegas
 ------------------------
 * Install JDK >= 1.8.0
 * Install Payara (not glassfish!!!) >= 4.1, full profile: http://www.payara.co.uk/downloads
+ * JaxbAnnotation fix: put jackson-module-jaxb-annotations-*VERSION*.jar in *GLASSFISHINSTALL*/domains/*YOURDOMAIN*/autodeploy/bundles/
 * Install PostgreSQL: http://www.postgresql.org/download/
  * Create a user with username *user* and password *1234*.
  * Create *wegas_dev*, *wegas_test* and *wegas_jcr* databases with owner *user*.
