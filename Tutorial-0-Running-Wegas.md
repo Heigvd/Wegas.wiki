@@ -1,24 +1,11 @@
 Installing Wegas
 ------------------------
-* Install JDK >= 1.8.0
-* Install Payara (not glassfish!!!) >= 4.1, full profile: http://www.payara.fish/downloads
+* Install openJDK >= 1.8.0
+* Install Payara (not glassfish!!!) >= full profile: http://www.payara.fish/downloads
 * Install PostgreSQL: http://www.postgresql.org/download/
  * Create a user with username *user* and password *1234*.
- * Create *wegas_dev*, *wegas_test* and *wegas_jcr* databases with owner *user*.
+ * Create *wegas_dev* and *wegas_test* databases with owner *user*.
  * Download JDBC PostgreSQL driver (http://jdbc.postgresql.org/download.html) and place it in GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/
-*   For local installation (ie not maven release-profile) Download ehcache-2.9.0.jar and slf4j-api-1.7.7.jar and place them in GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/ and edit GLASSFISHINSTALL*/domains/*YOURDOMAIN*/lib/classes/ehcache.xml to 
-```xml
-<ehcache xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://ehcache.org/ehcache.xsd" updateCheck="false" monitoring="autodetect" dynamicConfig="false" name='Wegas EHCache'>
-<diskStore path="java.io.tmpdir/ehcache"/>
-    <cache name="combo"
-           maxBytesLocalHeap="30M"
-           overflowToOffHeap="false"
-           maxBytesLocalDisk="200M"
-           transactionalMode="off">
-        <persistence strategy="localTempSwap"/>
-    </cache>
-</ehcache>
-```
 *   Install and set up git: [http://help.github.com/win-set-up-git/]
 *   Clone Wegas repository and modules:
 ```bash
