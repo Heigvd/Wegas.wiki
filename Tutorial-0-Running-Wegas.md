@@ -2,6 +2,7 @@ Installing Wegas
 ------------------------
 * Install openJDK >= 1.8.0
 * Install Payara (not glassfish!!!) >= full profile: http://www.payara.fish/downloads
+ * ENABLE HazelCast ([payara admin console](http://localhost:4848) / server-config / Hazelcast)
 * Install PostgreSQL: http://www.postgresql.org/download/
  * Create a user with username *user* and password *1234*.
  * Create *wegas_dev* and *wegas_test* databases with owner *user*.
