@@ -1,10 +1,11 @@
-# Installing Wegas
+# Installing Wegas for Ubuntu
+## Installing with simple scripts
 ### With payara full
 
 ### With payara micro
 
 ----------------------------------------------
-# Installing Wegas step by step (For ubuntu dists)
+## Installing Wegas step by step
 * Install git  
 `sudo apt-get -y install git`
 * Clone Wegas and submodules
