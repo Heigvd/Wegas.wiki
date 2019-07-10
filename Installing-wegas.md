@@ -1,4 +1,3 @@
-# Installing Wegas for Ubuntu
 ## Installing with simple scripts
 ### With payara full
 
