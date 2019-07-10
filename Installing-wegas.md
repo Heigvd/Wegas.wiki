@@ -1,9 +1,7 @@
 ## Installing with simple scripts
-### With payara full
+* [With payara full](https://github.com/Heigvd/Wegas/blob/wegas-install/.install/ubuntu-18.04.2.install.full.sh)
+* [With payara micro](https://github.com/Heigvd/Wegas/blob/wegas-install/.install/ubuntu-18.04.2.install.micro.sh)
 
-### With payara micro
-
-----------------------------------------------
 ## Installing Wegas step by step
 * Install git  
 `sudo apt-get -y install git`
