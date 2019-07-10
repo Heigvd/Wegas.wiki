@@ -3,6 +3,8 @@ Simply download one of the scripts below and run it in the folder that you want 
 * [With payara full](https://raw.githubusercontent.com/Heigvd/Wegas/wegas-install/.install/ubuntu-18.04.2.install.full.sh)
 * [With payara micro](https://raw.githubusercontent.com/Heigvd/Wegas/wegas-install/.install/ubuntu-18.04.2.install.micro.sh)
 
+@[format](https://raw.githubusercontent.com/Heigvd/Wegas/wegas-install/.install/ubuntu-18.04.2.install.micro.sh)
+
 ## Installing Wegas step by step
 * Install git  
 `sudo apt-get -y install git`
