@@ -2,8 +2,7 @@ A Web Game Authoring System for rapid development of serious games without progr
 
 
 ### Tutorials
-1. [[Installing Wegas|installing Wegas]]
-1. [[Running Wegas|Tutorial-0-Running Wegas]]
+1. [[Installing & Running Wegas|installing Wegas]]
 1. [[Create a game model|Tutorial 1 Create a game model]]
 1. [[Using pages|Tutorial 2 Using pages]]
 1. [[Creating a new widget|Tutorial 3 – Creating a new widget]]
