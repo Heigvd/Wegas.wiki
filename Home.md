@@ -1,4 +1,4 @@
-A Web Game Authoring System for rapid development of serious games without programming skills. Wegas runs on a JEE server (Payara 4.1.2) and uses YUI 3 for the html client.
+A Web Game Authoring System for rapid development of serious games without programming skills. Wegas runs on a JEE server (Payara 5+) and uses YUI 3 for the html client.
 
 
 ### Tutorials
