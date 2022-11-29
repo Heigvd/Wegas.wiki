@@ -1,7 +1,7 @@
 ## Running Wegas
 ```bash
-git clone git@github.com:Heigvd/Wegas.git Wegas
-cd Wegas
+git clone git@github.com:Heigvd/Wegas.git wegas
+cd wegas
 git submodule init
 git submodule update
 cd wegas-runtime
