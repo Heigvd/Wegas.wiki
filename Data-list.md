@@ -1,12 +1,21 @@
 # Wegas data
+
 Only data stored in the relational database is described for now.
 
 ## All tables
-### i18n
+
+<details open>
+  <summary>i18n</summary>
+
 * translatablecontent
 * translatablecontent_translations
 
-### users, accounts, security
+</details>
+
+
+<details open>
+  <summary>users, accounts, security</summary>
+
 * abstractaccount
 * accountdetails
 * permission
@@ -16,7 +25,11 @@ Only data stored in the relational database is described for now.
 * users
 * users_roles
 
-### game
+</details>
+
+<details open>
+  <summary>game</summary>
+
 * game
 * gamemodel
 * gamemodelcontent
@@ -25,18 +38,30 @@ Only data stored in the relational database is described for now.
 * player
 * team
 * gameadmin
- 
-### variable
+
+</details>
+
+<details open>
+  <summary>variable</summary>
+
 * listdescriptor
 * listdescriptor_allowedtypes
 * listinstance
 * variabledescriptor
 * variableinstance
- 
-### variable - scope
+
+</details>
+
+<details open>
+  <summary>variable - scope</summary>
+
 * abstractscope
- 
-### variable - primitive
+
+</details>
+
+<details open>
+  <summary>variable - primitive</summary>
+
 * achievementdescriptor
 * achievementinstance
 * booleandescriptor
@@ -55,13 +80,21 @@ Only data stored in the relational database is described for now.
 * stringinstance
 * textdescriptor
 * textinstance
- 
-### variable - event
+
+</details>
+
+<details open>
+  <summary>variable - event</summary>
+
 * event
 * eventinboxdescriptor
 * eventinboxinstance
- 
-### variable - state machine
+
+</details>
+
+<details open>
+  <summary>variable - state machine</summary>
+
 * abstractstatemachinedescriptor
 * dialoguedescriptor
 * fsm_state
@@ -71,8 +104,12 @@ Only data stored in the relational database is described for now.
 * transitiondependency
 * transitionhistory
 * triggerdescriptor
- 
-### variable - mcq
+
+</details>
+
+<details open>
+  <summary>variable - mcq</summary>
+
 * choicedescriptor
 * choiceinstance
 * questiondescriptor
@@ -84,14 +121,22 @@ Only data stored in the relational database is described for now.
 * ? not found in tables MCQSingleResultChoiceDescriptor ?
 * whquestiondescriptor
 * whquestioninstance
- 
-### variable - messaging
+
+</details>
+
+<details open>
+  <summary>variable - messaging</summary>
+
 * attachment
 * inboxdescriptor
 * inboxinstance
 * message
- 
-### variable - survey
+
+</details>
+
+<details open>
+  <summary>variable - survey</summary>
+
 * surveychoicesdescriptor
 * surveydescriptor
 * surveydescriptor_token
@@ -102,8 +147,12 @@ Only data stored in the relational database is described for now.
 * surveysectiondescriptor
 * surveysectioninstance
 * surveytextdescriptor
- 
-### variable - reviewing
+
+</details>
+
+<details open>
+  <summary>variable - reviewing</summary>
+
 * categorizedevaluationdescriptor
 * categorizedevaluationinstance
 * evaluationdescriptor
@@ -116,8 +165,12 @@ Only data stored in the relational database is described for now.
 * peerreviewdescriptor
 * peerreviewinstance
 * review
- 
-### variable - resource management
+
+</details>
+
+<details open>
+  <summary>variable - resource management</summary>
+
 * activity
 * assignment
 * burndowndescriptor
@@ -138,15 +191,26 @@ Only data stored in the relational database is described for now.
 * taskinstance_plannification
 * taskinstance_properties
 * wrequirement
- 
-### liquibase
+
+</details>
+
+<details open>
+  <summary>liquibase</summary>
+
 * databasechangelog
 * databasechangeloglock
- 
-### sequence
+
+</details>
+
+<details open>
+  <summary>sequence</summary>
+
 * sequence
 
+</details>
+
 ## All sequences
+
 * seq_gen_sequence
 * mcqvarinstrep_seq
 
