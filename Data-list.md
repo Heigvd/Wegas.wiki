@@ -44,9 +44,6 @@ Only data stored in the relational database is described for now.
 <details open>
   <summary>variable</summary>
 
-* listdescriptor
-* listdescriptor_allowedtypes
-* listinstance
 * variabledescriptor
 * variableinstance
 
@@ -56,6 +53,15 @@ Only data stored in the relational database is described for now.
   <summary>variable - scope</summary>
 
 * abstractscope
+
+</details>
+
+<details open>
+  <summary>variable - folder</summary>
+
+* listdescriptor
+* listdescriptor_allowedtypes
+* listinstance
 
 </details>
 
