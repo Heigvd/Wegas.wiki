@@ -7,3 +7,4 @@ Data entry point
 
 ## Specific documentation
 * [[Data game]]
+* [[Data variable]] (not yet completed)
