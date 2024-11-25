@@ -207,6 +207,20 @@ Game info required for invoicing.
 
 # Class diagrams
 
+## Game model definition
+
+```mermaid
+classDiagram
+
+GameModel -- GameModel : based on
+GameModel *-- GameModelLanguage
+GameModel *-- Page
+GameModel *-- GameModelContent : library
+GameModel *-- GameModelProperties
+GameModel *-- VariableDescriptor : only the root ones
+GameModel *-- VariableDescriptor : all
+```
+
 ## Game model lifecycle (aka play a session)
 
 ```mermaid
@@ -241,20 +255,6 @@ VariableInstance *-- PlayerScope
 ```
 
 A variable descriptor also has a variable default instance. Which is used to initiate the live variable instances.
-
-## Game model definition
-
-```mermaid
-classDiagram
-
-GameModel -- GameModel : based on
-GameModel *-- GameModelLanguage
-GameModel *-- Page
-GameModel *-- GameModelContent : library
-GameModel *-- GameModelProperties
-GameModel *-- VariableDescriptor : only the root ones
-GameModel *-- VariableDescriptor : all
-```
 
 ## Invoicing data
 
