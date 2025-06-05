@@ -88,4 +88,23 @@ The following null are OK.
 * TextDescriptor defaultInstance trValue
 * WhQuestionDescriptor defaultInstance feedback
 
+## PMG Specific
+
+- For step 5 you can use the following regex with a capture group to select all refId fields and append your custom values : ("refId" : "[a-z]*:[a-z-A-Z0-9]*)
+![image](https://github.com/user-attachments/assets/c7066f71-3320-4a65-9d5d-31473df4982f)
+
+- Update listDescriptor name values for the following :
+  - listDescriptor to questionsPeriod3_7 
+  - listDescriptor_AzFE80 to questionsPeriod3_8
+  - listDescriptor_pda00C to questionsPeriod3_9
+  - listDescriptor_sjhM2X to questionsPeriod3_10
+  - listDescriptor_4GZApk to questionsPeriod3_11
+  - listDescriptor_R7aBxe to questionsPeriod3_12
+  - listDescriptor_lce8jt to questionsPeriod3_13
+  - listDescriptor_RlS7Qe to questionsPeriod3_14
+  - listDescriptor_9Q7Tvh to questionsPeriod3_15
+  - listDescriptor_c6PTRF to questionsPeriod3_16
+
+- Remove listDescriptor with editorTag "UI Texts" and all it's contents.
+
 
