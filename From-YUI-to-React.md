@@ -117,3 +117,5 @@ The following null are OK.
 - set the homeText as model’s
 
 - update VariablesTypes.d.ts (copy this in Internal Client Script in Wegas to our GitHub code)
+
+- add a '-R’ to the logID so that it is different
