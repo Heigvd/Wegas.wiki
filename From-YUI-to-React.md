@@ -129,4 +129,6 @@ The following null are OK.
   - all trainer properties
   - languages
 
-- make end popup works (TBD)
+- make end popup works
+  - edit and save the text in wegas
+  - remove the potential / before an file image link
