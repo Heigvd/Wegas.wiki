@@ -116,6 +116,8 @@ The following null are OK.
 
 - set the homeText as model’s
 
+- fix P100 trigger (from question has been replied to question’s value greater than 0)
+
 - update VariablesTypes.d.ts (copy this in Internal Client Script in Wegas to our GitHub code)
 
 - add a '-R’ to the logID so that it is different
