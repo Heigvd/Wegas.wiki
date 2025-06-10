@@ -119,3 +119,10 @@ The following null are OK.
 - update VariablesTypes.d.ts (copy this in Internal Client Script in Wegas to our GitHub code)
 
 - add a '-R’ to the logID so that it is different
+
+- check that this data are ok with the scénario
+  - indicators labels
+  - execution periods nb
+  - time unit
+  - all trainer properties
+  - languages
