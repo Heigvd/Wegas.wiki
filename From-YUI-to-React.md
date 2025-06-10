@@ -92,6 +92,7 @@ The following null are OK.
 
 - For step 5 you can use the following regex with a capture group to select all refId fields and append your custom values : ("refId" : "[a-z]*:[a-z-A-Z0-9]*)
 ![image](https://github.com/user-attachments/assets/c7066f71-3320-4a65-9d5d-31473df4982f)
+- the last refId (this of the gameModel must match the model’s)
 
 - Update listDescriptor name values for the following :
   - listDescriptor to questionsPeriod3_7 
@@ -107,4 +108,10 @@ The following null are OK.
 
 - Remove listDescriptor with editorTag "UI Texts" and all it's contents.
 
+- remove the YUI CSS
+- remove the YUI pages
 
+- update pmg.indicators.managementApproval to match managementApproval labels
+- update pmg.indicators.userApproval to match userApproval labels
+
+- set the homeText as model’s
