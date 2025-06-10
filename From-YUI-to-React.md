@@ -128,3 +128,5 @@ The following null are OK.
   - time unit
   - all trainer properties
   - languages
+
+- make end popup works (TBD)
