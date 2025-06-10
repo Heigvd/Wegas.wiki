@@ -115,3 +115,5 @@ The following null are OK.
 - update pmg.indicators.userApproval to match userApproval labels
 
 - set the homeText as model’s
+
+- update VariablesTypes.d.ts (copy this in Internal Client Script in Wegas to our GitHub code)
