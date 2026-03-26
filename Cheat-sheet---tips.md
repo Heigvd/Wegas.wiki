@@ -11,3 +11,6 @@
 # MacOS
 
 `shift command 4` to select a rectangle to screenshot.
+
+# PostgreSQL
+see [the PostgreSQL page](https://github.com/Heigvd/Wegas/wiki/PostgreSQL-DB#cheat-sheet--tips)
