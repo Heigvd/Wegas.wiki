@@ -1,12 +1,12 @@
 # IntelliJ
 
-`shift command f` to search in files.
+`shift command f` to find in files.
 
-`shift command a` to search a command.
+`shift command a` to seek a command.
 
 `shift command o` to open a file.
 
-`shift shift` to search everywhere.
+`shift shift` to seek everywhere.
 
 # MacOS
 
