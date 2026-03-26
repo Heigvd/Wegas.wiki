@@ -8,18 +8,23 @@ Wegas stores its main data in a postgres relational database.
 
 ## locally
 ### install
-Install a postgres container in docker with 
-* one user (user), 
-* one database for your data (wegas_dev) 
-* one database for the automated tests (wegas_test)
+Install a postgres container (wegas_postgres) in docker with 
+* a user (user), 
+* a database for your data (wegas_dev) 
+* a database for the automated tests (wegas_test)
 
 following the [wegas install procedure](https://github.com/Heigvd/Wegas/tree/master/wegas-runtime#postgresql).
 
 ### access
 Run the command `docker exec -it wegas_postgres psql -U user wegas_dev`
 
+or `docker exec -it wegas_postgres psql -U user wegas_test`
+
+Now you can execute SQL or PSQL commands.
+
 ## dev + prod
 ### install
+Done through the helm chart.
 
 ### access
 Run the command `kubectl exec -it -n wegas <pod-name-like-wegas-psql-xxx> -- psql -U user wegas_dev`
@@ -50,4 +55,10 @@ If you add a `+` after the `\d[.]`, you will have extra information.
 
 `\db` : list of tablespaces
 
+`\q` or `exit` : quit
+
 ### SQL
+
+A command always ends with a `;`
+
+`select version();` : to get the version of PostgreSQL
