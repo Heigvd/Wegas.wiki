@@ -2,7 +2,7 @@
 
 Wegas stores its main data in a postgres relational database.
 
-### sources
+## references
 * https://www.postgresql.org/
 * https://www.postgresql.org/docs/14/index.html
 
