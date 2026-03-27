@@ -2,10 +2,6 @@
 
 Wegas stores its main data in a postgres relational database.
 
-## references
-* https://www.postgresql.org/
-* https://www.postgresql.org/docs/14/index.html
-
 ## locally
 ### install
 Install a postgres container (wegas_postgres) in docker with 
@@ -30,7 +26,7 @@ Done through the helm chart.
 Run the command `kubectl exec -it -n wegas <pod-name-like-wegas-psql-xxx> -- psql -U user wegas_dev`
 
 ## liquibase
-Liquibase is used to update the schemas.
+Liquibase is used to update the database structure. See [[the liquibase wiki page|Liquibase]].
 
 ## cheat sheet + tips
 ### PSQL commands
@@ -62,3 +58,7 @@ If you add a `+` after the `\d[.]`, you will have extra information.
 A command always ends with a `;`
 
 `select version();` : to get the version of PostgreSQL
+
+## references
+* https://www.postgresql.org/
+* https://www.postgresql.org/docs/14/index.html
