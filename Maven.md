@@ -18,6 +18,7 @@ Apache Maven is a software project management and comprehension tool. Based on t
 ## Links
 * https://mvnrepository.com/ indexes the Maven repositories, providing developers with a fast and easy way to search for packages and their dependencies.
 * https://maven.apache.org/
+* https://maven.apache.org/guides/getting-started/index.html
 
 ## Structure
 In Wegas, the main project (= module) is wegas-project. It contains multiple modules : build-tools, wegas-core, wegas-ts-api, wegas-app, wegas-resources, wenerator-maven-plugin, wegas-runtime, wegas-annotation (the sorting is important to handle the dependencies). This structure allow to build everything with one call at wegas-project level.
@@ -39,6 +40,11 @@ Some modules have a `src/site/site.xml` file to configure the reporting.
 * `mvn test -pl wegas-core -Dtest=xxxTest` to run a specific test
 
 ## Dependencies
+see [maven documentation](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html).
+
+The dependencies are locally stored in a .m2 folder at root.
+
+The dependency management section is a mechanism for centralizing dependency information. When you have a set of projects that inherit from a common parent, it's possible to put all information about the dependency in the common POM and have simpler references to the artifacts in the child POMs. wegas-project pom.xml defines the version of all the dependencies for all modules in the `dependencyManagement`.
 
 
 ## Reporting
