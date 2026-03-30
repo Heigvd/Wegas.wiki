@@ -42,7 +42,7 @@ Some modules have a `src/site/site.xml` file to configure the reporting.
 
 
 ## Reporting
-
+* `mvn site` to generate a reporting site. It is available in `target/site`
 
 ## Cheat sheet & tricks
 Add `-pl wegas-core` by example to run the maven command only in the wegas-core module.
