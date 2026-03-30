@@ -58,3 +58,5 @@ albasim-catalog > charts > wegas > ... > templates > mongo.yaml
 ### direct dependencies
 * Jakarta 10.0.0 (see [compatibility matrix](https://en.wikipedia.org/wiki/Jakarta_EE))
   * payara 6.2024.8 (see [jakarta > compatible products > Jakarta EE xx > Jakarta EE 10 Platform Compatible Products > Payara Server Community](https://jakarta.ee/compatibility/))
+    * eclipse link (hint in [payara pom.xml (choose the branche)](https://github.com/payara/Payara/blob/main/pom.xml))
+    * arquillian (hint in [payara test samples pom.xml (choose the branche)](https://github.com/payara/Payara/blob/main/appserver/tests/payara-samples/pom.xml))
