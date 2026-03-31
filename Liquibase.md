@@ -97,7 +97,7 @@ Liquibase will add two tables in the database : databasechangelog and databasech
 The table databasechangelog keeps the trace of which changes are already executed based on unique file names and a check sum of their content.
 
 ## Change set application
-When running wegas the unapplied changes are applied to the database (likely wegas_dev). Each change set will result in an INFO log output that looks like
+When running wegas the unapplied changes are applied to the database (likely wegas_dev). Each change set will result in an `[liquibase.changelog]` log output that looks like
 
 ``ChangeSet dbchangelogs/1774959964.xml::1774959984613-9::username ran successfully in 46ms``
 
