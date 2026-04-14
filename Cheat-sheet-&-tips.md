@@ -14,3 +14,6 @@
 
 # PostgreSQL
 see [the PostgreSQL page](https://github.com/Heigvd/Wegas/wiki/PostgreSQL-DB#cheat-sheet--tips)
+
+# GitHub
+filter `status != Done AND watcher = <a-user-id-number> ORDER BY created DESC` to have all work items watched by someone.
