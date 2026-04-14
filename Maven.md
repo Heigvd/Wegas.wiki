@@ -53,3 +53,11 @@ The dependency management section is a mechanism for centralizing dependency inf
 ## Cheat sheet & tricks
 Add `-pl wegas-core` by example to run the maven command only in the wegas-core module.
 To get info about a goal, run something like `mvn compiler:help -Ddetail=true -Dgoal=compile`
+
+### In IntelliJ
+
+Maven tool window (View -> Tool Windows -> Maven).
+
+`Dependency Analyzer` editor (from Maven tool window > right-click on a Dependency > Analyze Dependencies... ).
+
+There are actions for pom.xml files (right-click > Maven > ...).
