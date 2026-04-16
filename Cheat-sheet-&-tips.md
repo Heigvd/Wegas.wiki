@@ -31,3 +31,6 @@ filter `status != Done AND watcher = <a-user-id-number> ORDER BY created DESC` t
 to test it
 * enable the language in the Properties trainer page
 * choose the new language as a player
+
+# DeepL
+List of supported language codes : https://developers.deepl.com/docs/getting-started/supported-languages
